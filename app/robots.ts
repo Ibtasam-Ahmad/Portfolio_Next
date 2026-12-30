@@ -7,9 +7,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        /* Next's build output and image optimiser endpoint carry no indexable
-           content and only waste crawl budget. */
-        disallow: ['/_next/', '/api/'],
+        /* Never disallow /_next/: it serves the CSS and JS, and Google needs
+           both to render the page it is ranking. */
       },
     ],
     sitemap: absolute('sitemap.xml'),

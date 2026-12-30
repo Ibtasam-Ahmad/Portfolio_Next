@@ -1,76 +1,138 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import content from '@/data/content.json';
+import { GroupArt, ProjectArt } from '@/components/Art';
+import { ArtToggle } from '@/components/LiveArt';
 import TechChip from '@/components/TechChip';
 
+type Project = (typeof content.projects)[number] & {
+  link?: string;
+  access?: string;
+  period?: string;
+  highlights?: string[];
+};
+
+/** "65% faster claims" → "65%" + "faster claims"; "1,200 accounts scored" → "1,200" + rest. */
+function splitImpact(impact: string) {
+  const m = impact.match(/^(\d[\d,]*(?:%|x)?)\s+(.*)$/);
+  return m ? { figure: m[1], rest: m[2] } : { figure: '', rest: impact };
+}
+
+function Highlights({ items }: { items: string[] }) {
+  return (
+    <ul className="highlights">
+      {items.map((h) => <li key={h}>{h}</li>)}
+    </ul>
+  );
+}
+
+function Detail({ project, featured = false }: { project: Project; featured?: boolean }) {
+  return (
+    <>
+      {project.period && <p className="case-period">{project.period}</p>}
+      <div className="case-body">
+        <div>
+          <h4>The problem</h4>
+          <p>{project.problem}.</p>
+        </div>
+        <div>
+          <h4>What I built</h4>
+          <p>{project.solution}.</p>
+        </div>
+      </div>
+      {project.highlights &&
+        (featured ? (
+          <details className="case-more">
+            <summary>What went into it</summary>
+            <Highlights items={project.highlights} />
+          </details>
+        ) : (
+          <Highlights items={project.highlights} />
+        ))}
+      <p className="tech-line">
+        {project.tags.map((t) => <TechChip key={t} label={t} />)}
+      </p>
+      {project.link && (
+        <a className="text-link" href={project.link} target="_blank" rel="noopener noreferrer">View the code</a>
+      )}
+      {project.access && <p className="case-access">{project.access}</p>}
+    </>
+  );
+}
+
 export default function Projects() {
-  const { projects } = content;
   const copy = content.sections.projects;
+  const featured = copy.featured
+    .map((id) => content.projects.find((p) => p.id === id) as Project | undefined)
+    .filter((p): p is Project => Boolean(p));
+  const groups = copy.groups.map((g) => ({
+    ...g,
+    projects: g.ids.map((id) => content.projects.find((p) => p.id === id) as Project | undefined).filter((p): p is Project => Boolean(p)),
+  }));
 
   return (
     <section id="work" className="section" aria-labelledby="work-heading">
-      <motion.div
-        className="container"
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-80px' }}
-        transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
-      >
-        {/* Split head, as in Services: the heading and intro never fill a
-            1200px row, so the right half of this section read as unfinished.
-            A KPI row of stat tiles is the correct form for a handful of
-            headline numbers (not a chart), and it answers the question the
-            intro raises, namely how twelve relates to the whole body of work. */}
-        <div className="section-head-split">
-          <div>
-            <span className="section-label">{copy.label}</span>
-            <h2 id="work-heading" className="section-title">{copy.heading}</h2>
-            <p style={{ lineHeight: 1.8 }}>{copy.intro}</p>
-          </div>
-
-          <aside className="card head-aside">
-            <h3 className="head-aside-title">{copy.aside.heading}</h3>
-            <dl className="head-stats">
-              {copy.aside.stats.map((stat) => (
-                <div key={stat.label} className="head-stat">
-                  <dt className="head-stat-value">{stat.value}</dt>
-                  <dd className="head-stat-label">{stat.label}</dd>
-                </div>
-              ))}
-            </dl>
-          </aside>
+      <div className="container">
+        <div className="section-intro">
+          <h2 id="work-heading">{copy.heading}</h2>
+          <p>{copy.intro}</p>
+          <ArtToggle />
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(340px, 100%), 1fr))', gap: '24px' }}>
-          {projects.map((project) => (
-            <article key={project.id} className="card" style={{ padding: '32px' }}>
-              {/* space-between with no gap let a long impact line wrap into
-                  the year and sit flush against it. The gap separates them,
-                  flex-start keeps a two-line impact top-aligned with the
-                  year, and the min-height keeps every card's title on the
-                  same baseline whether the impact wraps or not. */}
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '20px', minHeight: '34px', marginBottom: '20px' }}>
-                <span className="mono-meta" style={{ color: 'var(--text-muted)', fontWeight: 500, flexShrink: 0 }}>{project.year}</span>
-                <span className="mono-meta" style={{ color: 'var(--accent)', fontWeight: 600, textAlign: 'right', maxWidth: '72%' }}>{project.impact}</span>
+        {featured.map((p) => {
+          const { figure, rest: claim } = splitImpact(p.impact);
+          return (
+            <article key={p.id} className="case">
+              <div>
+                <p className="case-result">
+                  <strong>{figure}</strong>
+                  <span>{claim}</span>
+                </p>
+                <ProjectArt id={p.id} />
               </div>
-
-              <h3 style={{ marginBottom: '12px', fontSize: '1.25rem', color: 'var(--text-primary)' }}>{project.title}</h3>
-
-              <p style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginBottom: '6px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em' }}>The Problem</p>
-              <p style={{ fontSize: '0.9375rem', marginBottom: '16px', lineHeight: 1.7 }}>{project.problem}</p>
-              <p style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginBottom: '6px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em' }}>The Solution</p>
-              <p style={{ fontSize: '0.9375rem', marginBottom: '20px', lineHeight: 1.7 }}>{project.solution}</p>
-
-              <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-                {project.tags.map((tag) => (
-                  <TechChip key={tag} label={tag} size="sm" />
-                ))}
+              <div>
+                <h3>{p.title}</h3>
+                <p className="case-hook">{p.hook}</p>
+                <Detail project={p} featured />
               </div>
             </article>
-          ))}
+          );
+        })}
+
+        <h3 className="more-heading">{copy.moreHeading}</h3>
+        {groups.map((g) => (
+          <div key={g.title} className="more-group">
+            <div>
+              <h4>{g.title}</h4>
+              <a className="text-link" href="#contact">{g.ask}</a>
+              <GroupArt name={g.art} />
+            </div>
+            <div className="more-list">
+              {g.projects.map((p) => (
+                <details key={p.id}>
+                  <summary>
+                    <span className="more-hook">{p.hook}</span>
+                    <span className="more-title">{p.title}</span>
+                  </summary>
+                  <div className="more-detail">
+                    <p className="more-result">{p.impact}.</p>
+                    <Detail project={p} />
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+        ))}
+
+        <div className="invite">
+          <h3>{copy.invite.heading}</h3>
+          <div>
+            <p>{copy.invite.text}</p>
+            <div className="invite-actions">
+              <a href="#contact" className="btn btn-primary">{copy.invite.cta}</a>
+              <a href={content.contact.whatsapp.href} target="_blank" rel="noopener noreferrer" className="text-link">{content.contact.whatsapp.label}</a>
+            </div>
+          </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

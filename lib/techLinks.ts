@@ -26,6 +26,10 @@ const TECH_LINKS: Record<string, string> = {
   langchain: 'https://www.langchain.com',
   langgraph: 'https://langchain-ai.github.io/langgraph/',
   tensorflow: 'https://www.tensorflow.org',
+  keras: 'https://keras.io',
+  yolo: 'https://docs.ultralytics.com',
+  qiskit: 'https://www.ibm.com/quantum/qiskit',
+  pennylane: 'https://pennylane.ai',
   pytorch: 'https://pytorch.org',
   unsloth: 'https://unsloth.ai',
   abacusai: 'https://abacus.ai',
@@ -55,7 +59,7 @@ const TECH_LINKS: Record<string, string> = {
   langfuse: 'https://langfuse.com',
   ragas: 'https://docs.ragas.io',
   'weights & biases': 'https://wandb.ai',
-  guardrails: 'https://www.guardrailsai.com',
+  guardrails: 'https://github.com/guardrails-ai/guardrails',
 
   // ── Mathematics & theory ──
   'linear algebra': 'https://en.wikipedia.org/wiki/Linear_algebra',
@@ -85,10 +89,41 @@ const TECH_LINKS: Record<string, string> = {
   flask: 'https://flask.palletsprojects.com',
   celery: 'https://docs.celeryq.dev',
   pydantic: 'https://docs.pydantic.dev',
+  elevenlabs: 'https://elevenlabs.io',
   twilio: 'https://www.twilio.com',
   vapi: 'https://vapi.ai',
 
+  sqlalchemy: 'https://www.sqlalchemy.org',
+  'retell ai': 'https://www.retellai.com',
+  opencv: 'https://opencv.org',
+  'node.js': 'https://nodejs.org',
+
+  // ── Added with the newer projects ──
+  prometheus: 'https://prometheus.io',
+  grafana: 'https://grafana.com',
+  expo: 'https://expo.dev',
+  'react native': 'https://reactnative.dev',
+  prisma: 'https://www.prisma.io',
+
+  // ── Current models ──
+  qwen: 'https://huggingface.co/Qwen',
+  gemma: 'https://ai.google.dev/gemma',
+  inkling: 'https://thinkingmachines.ai',
+  'claude skills': 'https://code.claude.com/docs/en/skills',
+
+  // ── Automation & integrations ──
+  'make.com': 'https://www.make.com',
+  salesforce: 'https://www.salesforce.com',
+  hubspot: 'https://www.hubspot.com',
+  jira: 'https://www.atlassian.com/software/jira',
+  'google workspace': 'https://workspace.google.com',
+  'google sheets': 'https://workspace.google.com/products/sheets/',
+  playwright: 'https://playwright.dev',
+  wordpress: 'https://wordpress.org',
+
   // ── Frontend ──
+  typescript: 'https://www.typescriptlang.org',
+  vite: 'https://vite.dev',
   react: 'https://react.dev',
   'next.js': 'https://nextjs.org',
   streamlit: 'https://streamlit.io',
@@ -97,6 +132,9 @@ const TECH_LINKS: Record<string, string> = {
   // ── Databases & vector stores ──
   postgresql: 'https://www.postgresql.org',
   mysql: 'https://www.mysql.com',
+  supabase: 'https://supabase.com',
+  airtable: 'https://www.airtable.com',
+  redis: 'https://redis.io',
   mongodb: 'https://www.mongodb.com',
   faiss: 'https://faiss.ai',
   pinecone: 'https://www.pinecone.io',
@@ -110,6 +148,7 @@ const TECH_LINKS: Record<string, string> = {
   docker: 'https://www.docker.com',
   kubernetes: 'https://kubernetes.io',
   aws: 'https://aws.amazon.com',
+  'google cloud': 'https://cloud.google.com',
   azure: 'https://azure.microsoft.com',
   'github actions': 'https://github.com/features/actions',
   vercel: 'https://vercel.com',

@@ -1,38 +1,29 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Fredoka, Press_Start_2P } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
-import AmbientBackground from "@/components/AmbientBackground";
 import content from "@/data/content.json";
 import { SITE_URL, jsonLdGraph } from "@/lib/seo";
 
 /*
-  Self-hosted through next/font instead of an @import in globals.css: no
-  render-blocking round trip to Google, no layout shift, and each family is
-  exposed as a CSS variable the stylesheet reads (--font-body / --font-heading).
-
-  Only Inter is preloaded. Fredoka and Press Start 2P are used by four of the
-  seventeen design styles, so `preload: false` keeps a visitor who never
-  switches looks from downloading fonts they will never see; the browser
-  fetches them the moment a style that needs them is applied.
+  Font files live in app/fonts, so a build never depends on Google Fonts being
+  reachable. Archivo (latin) keeps its width axis: wide and heavy for headings,
+  normal for text. The STIX Two file holds only the characters used in the
+  formulas; add a new symbol to a formula and it falls back to a system serif.
+  Both families are under the SIL Open Font License.
 */
-const inter = Inter({
-  subsets: ["latin"],
+const archivo = localFont({
+  src: "./fonts/archivo-latin.woff2",
+  weight: "100 900",
+  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
   display: "swap",
-  variable: "--font-inter",
+  variable: "--font-archivo",
 });
 
-const fredoka = Fredoka({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-fredoka",
-  preload: false,
-});
-
-const pressStart = Press_Start_2P({
-  subsets: ["latin"],
+const stix = localFont({
+  src: "./fonts/stix-formulas.woff2",
   weight: "400",
   display: "swap",
-  variable: "--font-press-start",
+  variable: "--font-stix",
   preload: false,
 });
 
@@ -54,6 +45,8 @@ export const metadata: Metadata = {
   creator: site.name,
   publisher: site.name,
   category: "technology",
+  /* Set GOOGLE_SITE_VERIFICATION in Vercel to the code Search Console gives. */
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION },
   alternates: {
     canonical: "/",
   },
@@ -97,11 +90,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  /* Matches the default (Minimalism) canvas in each mode, so the mobile
-     browser chrome blends with the page instead of banding against it. */
+  /* The hero blue of each theme. */
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0b0b0a" },
-    { media: "(prefers-color-scheme: light)", color: "#fafaf8" },
+    { media: "(prefers-color-scheme: light)", color: "#15269b" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1239" },
   ],
 };
 
@@ -111,8 +103,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   /*
-    suppressHydrationWarning on <html>: the blocking script in <head> stamps
-    `class="light"` and `data-style` onto this element before React hydrates,
+    suppressHydrationWarning on <html>: the blocking script in <head> adds
+    `class="dark"` to this element before React hydrates,
     so a returning visitor never sees a flash of the default theme. React then
     finds attributes the server never sent and logs "Extra attributes from the
     server". The divergence is deliberate and confined to this one element,
@@ -121,7 +113,7 @@ export default function RootLayout({
   return (
     <html
       lang={site.language}
-      className={`${inter.variable} ${fredoka.variable} ${pressStart.variable}`}
+      className={`${archivo.variable} ${stix.variable}`}
       suppressHydrationWarning
     >
       <head>
@@ -131,7 +123,7 @@ export default function RootLayout({
             crawler free to ignore both. One declaration, one owner. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.add('light');}var s=localStorage.getItem('designStyle');if(s){document.documentElement.setAttribute('data-style', s);}}catch(e){}})();`,
+            __html: `(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark');}})();`,
           }}
         />
         {/* Structured data. Server-rendered into the initial HTML so it is in
@@ -145,7 +137,6 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <AmbientBackground />
         {children}
       </body>
     </html>

@@ -2,37 +2,28 @@
   "site": {
     "name": "Ibtasam Ahmad",
     "url": "https://portfolio-ibtasam-ahmad.vercel.app",
-    "title": "Ibtasam Ahmad | AI Engineer, LLM & RAG Developer",
+    "title": "Ibtasam Ahmad: AI Software House for RAG, Agents and SaaS",
     "titleTemplate": "%s | Ibtasam Ahmad",
-    "description": "AI engineer building production LLM systems: RAG pipelines, fine-tuned models, agentic workflows and full-stack SaaS. 25+ AI systems shipped for 100+ clients.",
-    "tagline": "I build AI products, not prototypes.",
-    "jobTitle": "AI Engineer & Full-Stack Developer",
+    "description": "I'm Ibtasam Ahmad, a one-person AI software house in Lahore. I build RAG systems, AI agents, voicebots and full SaaS products for clients worldwide.",
+    "tagline": "I'm a software house of one.",
+    "jobTitle": "Senior AI/ML Engineer and independent software house",
     "locale": "en_US",
     "language": "en",
     "email": "shibtasam@gmail.com",
     "keywords": [
-      "AI engineer",
-      "LLM developer",
+      "Ibtasam Ahmad",
+      "AI software house",
+      "AI software house Pakistan",
+      "AI software house Lahore",
+      "AI development services",
       "RAG development",
+      "AI agent development",
+      "voicebot development",
       "LLM fine-tuning",
-      "agentic AI developer",
-      "LangChain developer",
-      "LangGraph",
-      "machine learning engineer",
-      "generative AI consultant",
-      "AI chatbot development",
-      "AI automation",
-      "full-stack AI developer",
-      "FastAPI developer",
-      "Django developer",
-      "Next.js developer",
-      "vector database",
-      "micro-SaaS development",
+      "AI SaaS development",
+      "freelance AI engineer",
       "hire AI engineer",
-      "AI engineer Pakistan",
-      "AI engineer Lahore",
-      "remote AI engineer",
-      "Ibtasam Ahmad"
+      "mobile app development"
     ],
     "location": {
       "city": "Lahore",
@@ -41,144 +32,97 @@
       "countryName": "Pakistan"
     },
     "sameAs": [
+      "https://ibtasam-ahmad.netlify.app/",
       "https://github.com/Ibtasam-Ahmad",
       "https://pk.linkedin.com/in/ibtasam-ahmad",
       "https://medium.com/@shibtasam",
       "https://doi.org/10.48550/arXiv.2409.08297"
     ],
     "alumniOf": [
-      { "name": "University of the Punjab", "url": "https://pu.edu.pk" }
+      {
+        "name": "University of the Punjab",
+        "url": "https://pu.edu.pk"
+      }
     ],
-    "worksFor": { "name": "Visnext Software Solutions" },
-    "ogImageAlt": "Ibtasam Ahmad, AI Engineer building production LLM, RAG and agentic systems"
+    "worksFor": {
+      "name": "Visnext Software Solutions"
+    },
+    "ogImageAlt": "Ibtasam Ahmad. I'm a software house of one."
   },
   "nav": [
-    { "label": "About", "href": "#about" },
-    { "label": "Services", "href": "#services" },
-    { "label": "Work", "href": "#work" },
-    { "label": "Experience", "href": "#experience" },
-    { "label": "Resume", "href": "#resume" }
+    {
+      "label": "Work",
+      "href": "/#work"
+    },
+    {
+      "label": "Services",
+      "href": "/#services"
+    },
+    {
+      "label": "How it runs",
+      "href": "/#approach"
+    },
+    {
+      "label": "About",
+      "href": "/#about"
+    },
+    {
+      "label": "Contact",
+      "href": "/#contact"
+    }
   ],
   "hero": {
     "badge": "Available for new projects",
     "location": "AI Engineer & Full-Stack Developer · Lahore, Pakistan · Working remotely worldwide",
     "greetingPrefix": "Hi, I'm",
     "name": "Ibtasam Ahmad",
-    "headlineLine1": "I build AI products,",
-    "headlineLine2": "not prototypes.",
-    "paragraph": "Computational physicist turned AI engineer. I work from the mathematics of the model to the billing page of the product around it: LLM fine-tuning, RAG retrieval, agentic architectures, backend, frontend, cloud and CI/CD. Not notebooks and scripts, but systems that hold up in production.",
-    "primaryCta": { "label": "View My Work", "href": "#work" },
-    "whatsappCta": { "label": "WhatsApp", "href": "https://wa.me/message/NNXCQB4E5X7HF1" },
-    "secondaryCta": { "label": "Let's Talk", "href": "#contact" },
+    "role": "independent AI software house",
+    "fieldAction": "Run gradient descent from a new point",
+    "headlineLine1": "I'm a software",
+    "headlineLine2": "house of one.",
+    "paragraph": "I build AI products and keep them running: the interface, the models, the backend, the cloud setup, the testing. You explain the problem to me once, and I'm also the one who writes the code. I have a degree in Computational Physics and I'm doing a Master's in AI.",
+    "primaryCta": {
+      "label": "See the work",
+      "href": "#work"
+    },
+    "whatsappCta": {
+      "label": "WhatsApp",
+      "href": "https://wa.me/message/NNXCQB4E5X7HF1"
+    },
+    "secondaryCta": {
+      "label": "Discuss a project",
+      "href": "#contact"
+    },
     "stats": [
-      { "number": "4+", "label": "Years Experience" },
-      { "number": "25+", "label": "AI Systems Built" },
-      { "number": "100+", "label": "Clients Served" },
-      { "number": "23K+", "label": "LinkedIn Followers" }
-    ]
-  },
-  "cat": {
-    "name": "Tensor",
-    "role": "resident ML engineer",
-    "intro": "Hi, I'm Tensor. Click me, or hit \"Try a Look\", and I'll restyle the whole site, and myself with it.",
-    "introMenu": "Hi, I'm Tensor. Click me, or open the menu and tap \"Try a Look\", and I'll restyle the site, and myself with it.",
-    "idle": "Click me and the whole site changes look. So do I.",
-    "action": "Click to change the site's design style",
-    "bored": "Bored. {name} is combusting. Click me for a new look."
-  },
-  "capabilities": {
-    "rotateSeconds": 7,
-    "note": "Illustrative figures modelled on typical engagements. Ask me for the measured numbers on yours.",
-    "charts": [
       {
-        "id": "ai-engineering",
-        "tab": "AI Engineering",
-        "title": "Answer accuracy by retrieval strategy",
-        "caption": "Each layer added to the pipeline in turn, scored on a held-out set of 1,240 question and answer pairs.",
-        "type": "columns",
-        "unit": "%",
-        "axisMax": 100,
-        "stat": { "value": "90.7%", "label": "accuracy after fine-tuning, up 39.3 points from the keyword baseline" },
-        "points": [
-          { "label": "Keyword search (BM25)", "short": "Keyword", "value": 51.4 },
-          { "label": "Vector search", "short": "Vector", "value": 67.9 },
-          { "label": "Hybrid SQL + vector", "short": "Hybrid", "value": 78.2 },
-          { "label": "With reranking", "short": "Rerank", "value": 85.6 },
-          { "label": "Fine-tuned model", "short": "Tuned", "value": 90.7 }
-        ]
+        "number": "4+",
+        "label": "years of experience"
       },
       {
-        "id": "ai-development",
-        "tab": "AI Development",
-        "title": "Operator hours per month, manual vs automated",
-        "caption": "Month one runs both processes in parallel while the pipeline is built and validated, then the manual workload falls away.",
-        "type": "emphasis-lines",
-        "unit": "h",
-        "axisMax": 240,
-        "stat": { "value": "1,249 h", "label": "saved across year one, a 51% reduction in operator time" },
-        "series": { "baseline": "Manual process", "improved": "With AI pipeline" },
-        "points": [
-          { "label": "Month 1", "short": "1", "value": 203, "improved": 203 },
-          { "label": "Month 2", "short": "2", "value": 198, "improved": 147 },
-          { "label": "Month 3", "short": "3", "value": 211, "improved": 118 },
-          { "label": "Month 4", "short": "4", "value": 194, "improved": 97 },
-          { "label": "Month 5", "short": "5", "value": 207, "improved": 88 },
-          { "label": "Month 6", "short": "6", "value": 216, "improved": 84 },
-          { "label": "Month 7", "short": "7", "value": 189, "improved": 76 },
-          { "label": "Month 8", "short": "8", "value": 201, "improved": 79 },
-          { "label": "Month 9", "short": "9", "value": 196, "improved": 72 },
-          { "label": "Month 10", "short": "10", "value": 208, "improved": 77 },
-          { "label": "Month 11", "short": "11", "value": 213, "improved": 74 },
-          { "label": "Month 12", "short": "12", "value": 199, "improved": 71 }
-        ]
+        "number": "25+",
+        "label": "AI systems built"
       },
       {
-        "id": "saas",
-        "tab": "SaaS Development",
-        "title": "Signup to paying customer",
-        "caption": "The funnel a subscription product is actually judged on, instrumented from day one.",
-        "type": "bars",
-        "unit": "",
-        "axisMax": 12000,
-        "stat": { "value": "4.1%", "label": "of visitors convert to paying, 17.4% of those who sign up" },
-        "points": [
-          { "label": "Visitors", "short": "Visitors", "value": 11482 },
-          { "label": "Signed up", "short": "Signed up", "value": 2714 },
-          { "label": "Activated", "short": "Activated", "value": 1486 },
-          { "label": "Retained at day 30", "short": "Retained", "value": 861 },
-          { "label": "Paying", "short": "Paying", "value": 473 }
-        ]
+        "number": "100+",
+        "label": "clients served"
       },
       {
-        "id": "scale",
-        "tab": "Large-Scale Systems",
-        "title": "p95 response time as load scales",
-        "caption": "Sustained-load runs at each step. Latency holds while throughput grows 250×, because the work is queued, cached and horizontally scaled.",
-        "type": "columns",
-        "unit": "ms",
-        "axisMax": 320,
-        "stat": { "value": "289 ms", "label": "p95 at 25,000 req/s, only 62% above the 100 req/s baseline" },
-        "points": [
-          { "label": "100 req/s", "short": "100", "value": 178 },
-          { "label": "500 req/s", "short": "500", "value": 186 },
-          { "label": "1k req/s", "short": "1k", "value": 193 },
-          { "label": "5k req/s", "short": "5k", "value": 214 },
-          { "label": "10k req/s", "short": "10k", "value": 247 },
-          { "label": "25k req/s", "short": "25k", "value": 289 }
-        ]
+        "number": "26K+",
+        "label": "LinkedIn followers"
       }
     ]
   },
   "about": {
     "label": "About Me",
-    "heading": "From Computational Physics to Production AI Systems",
-    "skillsHeading": "Tech Stack",
+    "heading": "A physicist who builds software",
+    "skillsHeading": "Tools I work with",
     "paragraphs": [
-      "I'm an AI engineer with a Computational Physics background, which means linear algebra, probability, optimisation and numerical methods are working tools rather than something I outsource to a framework. It's how I decide what a problem actually needs before reaching for a library.",
-      "That shows in the work: fine-tuning LLaMA 3.2 with Unsloth instead of prompting around a weak base model, hybrid SQL and vector retrieval instead of a default RAG template, and multi-agent graphs where the control flow is designed rather than hoped for.",
-      "The research side is published. A comparative study of LSTM and Quantum LSTM for stock market movement (arXiv), which grew out of my Computational Physics thesis.",
-      "The other half is shipping. Over 4+ years I've delivered SaaS and micro-SaaS products with authentication, payments, background workers, CI/CD and cloud deployment, 25+ AI systems in production for more than 100 clients across healthcare, real estate, e-commerce and finance.",
-      "I lean on modern AI tooling day to day, Cursor, Claude Code, Copilot, because leverage is the point. It's how one engineer covers architecture, training, backend, frontend and deployment on the same project without it showing in the result."
+      "I'm Ibtasam Ahmad, a Senior AI/ML Engineer in Lahore, Pakistan. I run my independent work like a software house, except that every job is mine.",
+      "I studied Computational Physics at the University of the Punjab, so I tend to work out the math of a problem before I reach for a library. In 2026 I started a Master's in Artificial Intelligence at UMT.",
+      "I also taught there. As a demonstrator at CHEP, the university's Centre for High Energy Physics, I helped more than 50 students with final-year projects and with their AI and physics coursework. My own thesis compared classical and quantum LSTM networks on stock data, and I'm a co-author of the arXiv preprint that followed.",
+      "My first projects after that were in computer vision: cameras that notice a missing helmet or a badly parked car. In 2024 I moved on to RAG chatbots and voicebots, and from there to multi-agent systems and complete products.",
+      "In 4+ years I've shipped more than 25 AI systems for over 100 clients. Lately that has meant document processing, voice AI, lead intelligence, clinical transcription and workflow automation, mostly with Python, FastAPI, Next.js, PostgreSQL, AWS and Make.com.",
+      "I can cover this much because I use Cursor, Claude Code and Copilot every day. I still decide what gets built and whether it's good enough to ship."
     ],
     "highlights": [
       "Trains and fine-tunes models, not just API calls",
@@ -191,21 +135,180 @@
       "Meta and IBM certified in full-stack and AI engineering"
     ],
     "skillGroups": [
-      { "label": "Mathematics & Theory", "skills": ["Linear Algebra", "Probability & Statistics", "Optimization", "Numerical Methods", "Time Series Analysis", "Quantum Machine Learning"] },
-      { "label": "AI / ML / GenAI", "skills": ["Python", "OpenAI", "Claude", "Gemini", "LLaMA", "DeepSeek", "Mistral", "Groq", "Hugging Face", "TensorFlow", "PyTorch", "scikit-learn", "RAG", "NLP", "Computer Vision", "Whisper", "Unsloth"] },
-      { "label": "Agents & Protocols", "skills": ["Agentic AI", "LangChain", "LangGraph", "MCP", "OpenAI Agents SDK", "CrewAI", "AutoGen", "LlamaIndex", "Multi-Agent Systems"] },
-      { "label": "Evaluation & Observability", "skills": ["LangSmith", "Langfuse", "RAGAS", "Weights & Biases", "Guardrails"] },
-      { "label": "Backend & APIs", "skills": ["Django", "FastAPI", "Flask", "Django REST", "Celery", "Pydantic"] },
-      { "label": "Frontend", "skills": ["React", "Next.js", "Streamlit", "Tailwind CSS"] },
-      { "label": "Databases & Vector Stores", "skills": ["PostgreSQL", "MySQL", "MongoDB", "FAISS", "Pinecone", "Chroma", "Qdrant", "Weaviate", "pgvector", "BigQuery"] },
-      { "label": "Cloud & DevOps", "skills": ["Docker", "Kubernetes", "AWS", "Azure", "GitHub Actions", "Vercel"] },
-      { "label": "AI Dev Tools", "skills": ["Cursor", "Claude Code", "GitHub Copilot", "OpenAI Codex", "ChatGPT", "Windsurf"] }
-    ]
+      {
+        "label": "Mathematics & Theory",
+        "skills": [
+          "Linear Algebra",
+          "Probability & Statistics",
+          "Optimization",
+          "Numerical Methods",
+          "Time Series Analysis",
+          "Quantum Machine Learning",
+          "Qiskit",
+          "PennyLane"
+        ]
+      },
+      {
+        "label": "AI / ML / GenAI",
+        "skills": [
+          "Python",
+          "Groq",
+          "Hugging Face",
+          "TensorFlow",
+          "PyTorch",
+          "scikit-learn",
+          "RAG",
+          "NLP",
+          "Computer Vision",
+          "Whisper",
+          "Unsloth",
+          "Keras",
+          "YOLO",
+          "Prompt Engineering",
+          "Model Evaluation",
+          "OCR",
+          "Speech-to-Text",
+          "OpenCV",
+          "Sentence Transformers"
+        ]
+      },
+      {
+        "label": "Models",
+        "skills": [
+          "OpenAI",
+          "Claude",
+          "Gemini",
+          "LLaMA",
+          "DeepSeek",
+          "Mistral",
+          "Qwen",
+          "Gemma",
+          "Inkling"
+        ]
+      },
+      {
+        "label": "Agents & Protocols",
+        "skills": [
+          "Agentic AI",
+          "LangChain",
+          "LangGraph",
+          "MCP",
+          "Claude Skills",
+          "OpenAI Agents SDK",
+          "CrewAI",
+          "AutoGen",
+          "LlamaIndex",
+          "Multi-Agent Systems",
+          "Voice Agents",
+          "Retell AI"
+        ]
+      },
+      {
+        "label": "Evaluation & Observability",
+        "skills": [
+          "LangSmith",
+          "Langfuse",
+          "RAGAS",
+          "Weights & Biases",
+          "Guardrails",
+          "Prometheus",
+          "Grafana"
+        ]
+      },
+      {
+        "label": "Backend & APIs",
+        "skills": [
+          "Django",
+          "FastAPI",
+          "Flask",
+          "Django REST",
+          "Celery",
+          "Pydantic",
+          "Twilio",
+          "Vapi",
+          "ElevenLabs",
+          "SQLAlchemy",
+          "REST APIs",
+          "Webhooks",
+          "Node.js"
+        ]
+      },
+      {
+        "label": "Automation & Integrations",
+        "skills": [
+          "Make.com",
+          "Salesforce",
+          "HubSpot",
+          "Jira",
+          "Google Workspace",
+          "Playwright",
+          "WhatsApp",
+          "WordPress",
+          "Google Calendar"
+        ]
+      },
+      {
+        "label": "Frontend",
+        "skills": [
+          "React",
+          "React Native",
+          "Next.js",
+          "Streamlit",
+          "Tailwind CSS",
+          "TypeScript",
+          "Vite",
+          "Expo"
+        ]
+      },
+      {
+        "label": "Databases & Vector Stores",
+        "skills": [
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "FAISS",
+          "Pinecone",
+          "Chroma",
+          "Qdrant",
+          "Weaviate",
+          "pgvector",
+          "BigQuery",
+          "Redis",
+          "Supabase",
+          "Airtable",
+          "Prisma"
+        ]
+      },
+      {
+        "label": "Cloud & DevOps",
+        "skills": [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "Google Cloud",
+          "Azure",
+          "GitHub Actions",
+          "Vercel"
+        ]
+      },
+      {
+        "label": "AI Dev Tools",
+        "skills": [
+          "Cursor",
+          "Claude Code",
+          "GitHub Copilot",
+          "OpenAI Codex",
+          "ChatGPT",
+          "Windsurf"
+        ]
+      }
+    ],
+    "photoAlt": "Portrait of Ibtasam Ahmad"
   },
   "approach": {
     "label": "How I Work",
-    "heading": "Depth Where It Matters, Shipped End to End",
-    "intro": "AI projects usually fail at one of two ends: the model was picked without understanding it, or it never made it out of the notebook. I cover both.",
+    "heading": "How a project runs",
+    "intro": "The steps are the same whether it's a two-week tool or a full product.",
     "covers": {
       "label": "What one engineer covers end to end",
       "items": [
@@ -222,62 +325,78 @@
     "aside": {
       "heading": "How a project actually runs",
       "steps": [
-        { "n": "01", "label": "Scope", "text": "The problem, the data and the number that will say it worked." },
-        { "n": "02", "label": "Build", "text": "A working slice running on your real data, not a slide deck." },
-        { "n": "03", "label": "Evaluate", "text": "A held-out set and a score, before anything goes near users." },
-        { "n": "04", "label": "Ship", "text": "Deployed with CI/CD and monitoring, source and docs handed over." }
+        {
+          "n": "01",
+          "label": "Scope",
+          "text": "We agree on the problem, the data, and the number that will tell us it worked."
+        },
+        {
+          "n": "02",
+          "label": "Build",
+          "text": "I get a small working version running on your real data."
+        },
+        {
+          "n": "03",
+          "label": "Evaluate",
+          "text": "I score it on examples it has never seen, before any user touches it."
+        },
+        {
+          "n": "04",
+          "label": "Ship",
+          "text": "It goes live with CI/CD and monitoring, and you get the source and docs."
+        }
       ]
     },
     "pillars": [
       {
         "id": 1,
-        "title": "The mathematics, not just the API",
-        "body": "A Computational Physics degree means linear algebra, probability, optimisation and numerical methods are working tools. I pick an architecture because the problem calls for it, and when training stops converging I can reason about why instead of swapping libraries.",
-        "proof": "Published on arXiv: LSTM vs. Quantum LSTM for stock market movement",
+        "title": "I know the math underneath",
+        "body": "My degree is in Computational Physics, so linear algebra, probability, optimization and numerical methods are things I use daily. When training stops converging, I can usually work out why. It also means I can explain why I picked one architecture over another.",
+        "proof": "Co-author of an arXiv preprint: LSTM vs. Quantum LSTM for stock market movement",
         "formula": "θ ← θ − η ∇θ ℒ(θ)",
         "formulaCaption": "the update rule under every training loop",
         "icon": "M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"
       },
       {
         "id": 2,
-        "title": "Built from scratch when it should be",
-        "body": "Fine-tuning LLaMA 3.2 with Unsloth rather than prompting around a weak base model. Hybrid SQL and vector retrieval rather than a default RAG template. Agent graphs with deliberate control flow rather than hoping the model plans well on its own.",
+        "title": "I'll train a model when prompting falls short",
+        "body": "I've fine-tuned LLaMA 3.2 with Unsloth when prompting a weak base model wasn't enough. For retrieval I often mix SQL and vector search. My agent graphs have explicit control flow, because models are still unreliable planners.",
         "proof": "LLaMA 3.2 fine-tuning · FAISS, Chroma, Pinecone · LangGraph multi-agent systems",
         "formula": "sim(q, d) = q·d / ‖q‖‖d‖",
-        "formulaCaption": "cosine similarity, the core of every retrieval step",
+        "formulaCaption": "cosine similarity, used in vector retrieval",
         "icon": "M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm4 4l2 2-2 2m4 2h4"
       },
       {
         "id": 3,
-        "title": "Products, not scripts",
-        "body": "A model behind an endpoint is not a product. What I hand over includes authentication, payments, background workers, error handling, CI/CD, deployment and a frontend a paying customer can use on day one.",
+        "title": "You get a product people can pay for",
+        "body": "A full product build includes authentication, payments, background workers, error handling, CI/CD and deployment, plus a frontend your customers can use from launch.",
         "proof": "SaaS and micro-SaaS delivered with Django, FastAPI, Celery, Docker and GitHub Actions",
         "formula": "p99 < 500ms · 99.9% uptime",
-        "formulaCaption": "the numbers a production service is judged on",
+        "formulaCaption": "typical targets for a production service",
         "icon": "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
       },
       {
         "id": 4,
-        "title": "Automation as leverage",
-        "body": "Pipelines that remove the manual step rather than shortening it, plus heavy use of modern AI tooling in my own workflow. That leverage is how one engineer owns architecture, training, backend, frontend and deployment on the same project.",
-        "proof": "40 to 70% average cost reduction on the workflows I automate",
+        "title": "I automate a lot, including my own work",
+        "body": "I'd rather remove a manual step than make it a bit faster. I also use AI tools heavily when I code, which is how I can handle the architecture, training, backend, frontend and deployment of one project.",
+        "proof": "Costs down 40 to 70% on workflows I've automated",
         "formula": "cost ∝ tokens × calls × price",
-        "formulaCaption": "what you optimise when inference bills scale",
+        "formulaCaption": "what drives your model bill",
         "icon": "M13 10V3L4 14h7v7l9-11h-7z"
       },
       {
         "id": 5,
-        "title": "Measured, not vibed",
-        "body": "\"It seems to work\" is not a launch criterion. Every pipeline ships with an evaluation set, a regression suite over prompts and retrieval, and a number attached, so a change that quietly makes answers worse gets caught before your users find it.",
+        "title": "I test before I call it done",
+        "body": "I build an evaluation set for each AI pipeline, with regression tests for its prompts and retrieval. If a change makes the answers worse, we find out before your users do.",
         "proof": "Held-out eval sets · retrieval and answer scoring · regression runs in CI",
         "formula": "F1 = 2PR / (P + R)",
-        "formulaCaption": "precision and recall, before anything goes live",
+        "formulaCaption": "precision and recall, checked before launch",
         "icon": "M9 17V7m4 10V11m4 6V9M5 21h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2z"
       },
       {
         "id": 6,
         "title": "Your data stays yours",
-        "body": "Healthcare records, claims and financial filings do not belong in someone else's training set. Sensitive fields get redacted before they reach a model, and where the data cannot leave the building I run open-weight models on your own infrastructure instead.",
+        "body": "Healthcare records, claims and financial filings shouldn't end up in someone else's training set. I can redact sensitive fields before a model sees them. If the data can't leave your building, I can run open-weight models on your own servers.",
         "proof": "PII redaction · self-hosted LLaMA and open-weight models · scoped access control",
         "formula": "PII → redact → embed → serve",
         "formulaCaption": "the order that keeps raw identifiers out of a vector store",
@@ -288,81 +407,237 @@
   "sections": {
     "services": {
       "label": "What I Build",
-      "heading": "AI Development Services",
-      "intro": "From LLM fine-tuning and retrieval pipelines to the billing page around them. I cover architecture, models, backend, frontend and cloud deployment myself, so there is one point of contact, no handoffs between specialists, and nothing lost in translation between them.",
+      "heading": "What I can build for you",
+      "intro": "Most of my work falls into one of these seven. If yours doesn't, describe the problem and I'll tell you how I'd approach it.",
       "industries": {
         "label": "Industries I have shipped into",
-        "items": ["Healthcare", "Real Estate", "Finance & FinTech", "Insurance", "E-commerce", "Education", "Security"]
+        "items": [
+          "Healthcare",
+          "Real Estate",
+          "Finance & FinTech",
+          "Insurance",
+          "E-commerce",
+          "Education",
+          "Security"
+        ]
       },
       "aside": {
-        "heading": "Every engagement includes",
+        "heading": "Included in a full build",
         "items": [
-          "Deployed and running in production, not a demo link",
+          "Deployment to production",
           "Source code, documentation and a proper handover",
-          "CI/CD, monitoring and error handling wired up",
-          "An evaluation set, so quality has a number attached"
+          "CI/CD, monitoring and error handling",
+          "An evaluation set that puts a number on quality"
         ],
-        "cta": { "label": "Not sure which one you need? Describe the problem.", "href": "#contact" }
+        "cta": {
+          "label": "Not sure which one you need? Tell me the problem.",
+          "href": "/#contact"
+        }
       }
     },
     "projects": {
       "label": "Selected Work",
-      "heading": "AI Projects & Case Studies",
-      "intro": "Twelve of more than 50 builds, picked because each one shows a different part of the job: multi-agent platforms, RAG pipelines, voice bots and document intelligence, across healthcare, real estate, finance, security, education, e-commerce and construction. Each lists the problem it was hired to solve, how it was built and the number it moved, all running in production rather than sitting in a notebook.",
-      "aside": {
-        "heading": "The record so far",
-        "stats": [
-          { "value": "12", "label": "Case studies below" },
-          { "value": "50+", "label": "Builds shipped" },
-          { "value": "25+", "label": "AI systems in production" },
-          { "value": "100+", "label": "Clients served" }
-        ]
+      "heading": "Problems I've worked on",
+      "featured": [
+        13,
+        22,
+        14,
+        23,
+        15
+      ],
+      "moreHeading": "Find a problem like yours",
+      "intro": "Forty projects so far. Two are early: CareVoice is a design and the restaurant bot is a first version. Start with the ones closest to your business: healthcare, phone calls and chat, or back-office work people still do by hand. Open any of them for the problem, what I built and what came of it.",
+      "groups": [
+        {
+          "title": "Healthcare and care",
+          "ask": "Tell me about your clinic",
+          "ids": [
+            34,
+            7,
+            35,
+            16,
+            26
+          ],
+          "art": "care"
+        },
+        {
+          "title": "Phone calls and chat",
+          "ask": "Tell me about the calls you miss",
+          "ids": [
+            3,
+            36,
+            37,
+            11
+          ],
+          "art": "calls"
+        },
+        {
+          "title": "Automation and the back office",
+          "ask": "Tell me which task you'd hand over first",
+          "ids": [
+            8,
+            1,
+            24,
+            25
+          ],
+          "art": "office"
+        },
+        {
+          "title": "Money, stock and credit",
+          "ask": "Tell me what you need to keep track of",
+          "ids": [
+            31,
+            40,
+            38
+          ],
+          "art": "shops"
+        },
+        {
+          "title": "Documents and knowledge",
+          "ask": "Tell me what's in your documents",
+          "ids": [
+            39,
+            12,
+            5,
+            29,
+            17,
+            20
+          ],
+          "art": "documents"
+        },
+        {
+          "title": "Finance and market data",
+          "ask": "Tell me what you need to know sooner",
+          "ids": [
+            2,
+            9,
+            19,
+            30,
+            6
+          ],
+          "art": "finance"
+        },
+        {
+          "title": "Education and hiring",
+          "ask": "Tell me about your product",
+          "ids": [
+            10,
+            33,
+            32,
+            18
+          ],
+          "art": "apps"
+        },
+        {
+          "title": "Security and computer vision",
+          "ask": "Tell me what you need checked",
+          "ids": [
+            4,
+            21,
+            28,
+            27
+          ],
+          "art": "security"
+        }
+      ],
+      "invite": {
+        "heading": "Does one of these sound like your week?",
+        "text": "I've built for clients in Germany, France, the UK, the US, the UAE, Singapore, Malaysia and Australia. I work remotely, so New Zealand and the rest of the Gulf are fine too. Write to me with the problem as you'd explain it to a colleague. I reply within 24 hours, and the person who replies is the one who builds it.",
+        "cta": "Tell me the problem"
       }
     },
     "experience": {
       "label": "Career Journey",
-      "heading": "AI Engineering Experience",
-      "intro": "Four years across three software firms and a university physics lab, moving from OCR and LSTM prototypes to fine-tuned LLaMA models, multi-agent architectures and retrieval pipelines carrying production traffic."
+      "heading": "Where I've worked",
+      "intro": "I started with part-time frontend and design work in 2021, moved into AI through a university physics lab, and now build multi-agent systems that run in production."
     },
     "publications": {
       "label": "Research",
-      "heading": "Published Research",
-      "intro": "Work that had to survive review rather than a blog post with citations. My Computational Physics thesis on quantum machine learning for time series became an arXiv preprint benchmarking classical LSTM against Quantum LSTM for stock market movement prediction.",
+      "heading": "Research and talks",
+      "intro": "My Computational Physics thesis was on quantum machine learning for time series. It became an arXiv preprint that benchmarks a classical LSTM against a Quantum LSTM on stock market movement. I'm now studying for a Master's in AI.",
       "aside": {
         "heading": "Paper details",
         "items": [
-          { "label": "Venue", "value": "arXiv preprint" },
-          { "label": "Identifier", "value": "arXiv:2409.08297" },
-          { "label": "Published", "value": "12 September 2024" },
-          { "label": "DOI", "value": "10.48550/arXiv.2409.08297" }
+          {
+            "label": "Venue",
+            "value": "arXiv preprint"
+          },
+          {
+            "label": "Identifier",
+            "value": "arXiv:2409.08297"
+          },
+          {
+            "label": "Published",
+            "value": "12 September 2024"
+          },
+          {
+            "label": "DOI",
+            "value": "10.48550/arXiv.2409.08297"
+          }
         ],
         "citationLabel": "Citation",
         "citation": "Mahmood, T., Ahmad, I., Ansar, M. M. Z., Darwish, J. A., & Sherwani, R. A. K. (2024). Comparative Study of Long Short-Term Memory (LSTM) and Quantum Long Short-Term Memory (QLSTM): Prediction of Stock Market Movement. arXiv:2409.08297."
+      },
+      "talk": {
+        "title": "The Connection Between Artificial Intelligence and Computational Physics",
+        "venue": "Talk at the Centre for High Energy Physics (CHEP), University of the Punjab, 2026",
+        "text": "I went back to CHEP to speak to students and researchers about AI in scientific simulation, machine learning on experimental data, and physics-informed neural networks."
       }
     },
     "blog": {
       "label": "Writing",
-      "heading": "Articles on AI & Machine Learning",
-      "intro": "Long-form explainers on agentic AI, retrieval-augmented generation, advanced prompting and quantum computing, written for engineers who want the mechanism rather than the hype. Published on Medium."
+      "heading": "How AI works, explained",
+      "intro": "I read AI updates every day and belong to several groups that follow the field. The ideas that last, I write up on Medium. I've drawn the main point of three articles here. Press play, or click a step.",
+      "moreHeading": "More articles"
     },
     "certifications": {
       "label": "Credentials",
-      "heading": "Certifications & Training",
-      "intro": "The formal credentials behind the practice: AI engineering and data science from IBM, machine learning from Stanford and DeepLearning.AI, full-stack engineering from Meta, and Azure AI fundamentals from Microsoft."
+      "heading": "Certifications and training",
+      "intro": "I took most of these between 2021 and 2024, at the start of my career. My more recent work is in the projects above.",
+      "verify": "Verify",
+      "strip": {
+        "title": "Microsoft Certified: Azure AI Fundamentals",
+        "text": "Issued to me by Microsoft. I also hold certificates from IBM in AI engineering and data science, from Meta in full-stack engineering, and from Cisco Networking Academy in cybersecurity.",
+        "all": "See all my certificates",
+        "badgeAlt": "Microsoft Certified: Azure AI Fundamentals badge",
+        "verify": "Verify on Credly"
+      },
+      "groups": [
+        {
+          "key": "ai",
+          "label": "AI and deep learning"
+        },
+        {
+          "key": "cloud",
+          "label": "Cloud and DevOps"
+        },
+        {
+          "key": "security",
+          "label": "More in cybersecurity"
+        },
+        {
+          "key": "dev",
+          "label": "Front end and data"
+        },
+        {
+          "key": "other",
+          "label": "Project management and design"
+        }
+      ]
     },
     "resume": {
       "label": "Resume",
-      "heading": "Download My CV",
-      "intro": "Every role, project, publication and skill in a single PDF, kept current.",
+      "heading": "Education and CV",
+      "intro": "I'm doing a Master's in AI, after a BS in Computational Physics. The PDF covers my roles, projects, publication and skills.",
       "cardHeading": "Ibtasam Ahmad, AI Engineer CV",
       "cardBody": "The full record of my experience, education, technical skills and shipped projects. Download it, or skip straight to a conversation about what you need built.",
-      "cta": "Download Resume (PDF)",
+      "cta": "Open the CV (PDF)",
       "educationHeading": "Education"
     },
     "testimonials": {
       "label": "Client Feedback",
-      "heading": "What Clients Say",
-      "intro": "Feedback from teams I have shipped for: healthcare NLP in France, voice telephony in the UAE, recommendation engines in Australia, academic search in Malaysia, and RAG pipelines in the US, UK and Singapore.",
+      "heading": "What clients say",
+      "intro": "From clients I've built for: healthcare NLP in France, a voice callbot in the UAE, product recommendations and multi-agent work in Australia, a PDF chatbot for a university in Malaysia, a RAG pipeline in the US, reporting automation in the UK and a support chatbot in Singapore.",
       "verify": {
         "label": "More recommendations on LinkedIn",
         "href": "https://pk.linkedin.com/in/ibtasam-ahmad"
@@ -370,93 +645,1725 @@
     }
   },
   "services": [
-    { "id": 1, "title": "Full-Stack AI Products", "description": "End-to-end development: UI, backend, AI integration, and cloud deployment. You get a complete, working product, not a prototype.", "icon": "M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" },
-    { "id": 2, "title": "LLM & Chatbot Development", "description": "Custom AI assistants, RAG chatbots, and voice-bots deployed in production, not demos. Your customers get answers 24/7.", "icon": "M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" },
-    { "id": 3, "title": "AI Automation & Pipelines", "description": "Replace manual, repetitive workflows with AI pipelines. Clients typically see a 40 to 70% drop in the operational cost of the task being automated.", "icon": "M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" },
-    { "id": 4, "title": "SaaS & Micro-SaaS", "description": "Launch subscription AI products with payment processing, authentication, and CI/CD deployment, ready to onboard paying customers from day one.", "icon": "M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" },
-    { "id": 5, "title": "API Development & Integration", "description": "Robust REST APIs with FastAPI, Django REST, or Flask, connecting your AI models to any frontend, mobile app, or third-party platform.", "icon": "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" },
-    { "id": 6, "title": "Data Intelligence & Analytics", "description": "Vector search pipelines, BigQuery analytics, and LLM-powered dashboards that turn raw data into decisions your team can act on.", "icon": "M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" },
-    { "id": 7, "title": "Model Training & Fine-Tuning", "description": "Fine-tuned LLaMA and open-weight models on your own data with Unsloth and Hugging Face, plus custom ML and deep learning models for NLP, vision, and time series when an off-the-shelf API is the wrong answer.", "icon": "M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" },
-    { "id": 8, "title": "Deployment, MLOps & Cost Control", "description": "Dockerised services, CI/CD with GitHub Actions, and deployment to AWS, Azure or Vercel, with monitoring and inference costs kept under control instead of discovered on the invoice.", "icon": "M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" },
-    { "id": 9, "title": "Evaluation, Guardrails & Testing", "description": "Held-out evaluation sets, retrieval and answer scoring, and regression runs in CI, so a prompt or model change that quietly makes answers worse gets caught before your users do.", "icon": "M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" }
+    {
+      "id": 1,
+      "slug": "rag-development",
+      "title": "RAG systems and knowledge assistants",
+      "description": "Answers from your own documents and data, with the sources attached so your team can check them.",
+      "metaTitle": "RAG Development Services",
+      "metaDescription": "I build RAG assistants that answer from your documents and data, with hybrid search, re-ranking, evaluation and full deployment.",
+      "lead": "Your team's answers are buried in PDFs, databases and shared drives. I build systems that find the right passage first, then let a model write the answer from it.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "People keep asking the same questions about the same documents, or you've tried a chatbot and it made things up. Retrieval-augmented generation helps with both, because each answer comes from material you control. If your data is small and rarely changes, a simpler search may be enough, and I'll say so."
+        ],
+        [
+          "How I build it",
+          "I start with your real documents, because scanned PDFs, tables and drawings each need different handling. Retrieval usually combines keyword, SQL and vector search with a re-ranking step. Depending on scale and what you already run, I use FAISS, Pinecone, Weaviate, Chroma or pgvector."
+        ],
+        [
+          "How we know it works",
+          "Before launch I score the system on questions from your own domain that it hasn't seen. The same set runs again whenever a prompt or model changes, so we notice if quality drops."
+        ]
+      ],
+      "projects": [
+        29,
+        7,
+        9,
+        5,
+        12,
+        11,
+        39
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "ai-agent-development",
+      "title": "AI agents and workflow automation",
+      "description": "Agents that read, decide and act across your tools, for the steps your team repeats every day.",
+      "metaTitle": "AI Agent Development and Workflow Automation",
+      "metaDescription": "I build multi-agent systems with LangGraph, CrewAI, AutoGen and MCP that automate reporting, claims, security and recruitment work.",
+      "lead": "An agent is worth building when the work needs judgment as well as steps. I design the control flow myself, so the system does what you expect and hands over to a person when it should.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "Your staff copy data between systems, assemble the same report every week or sort a queue by hand. If fixed rules can do the job, I'll build fixed rules, which are cheaper to run and easier to trust."
+        ],
+        [
+          "How I build it",
+          "I use LangGraph, LangChain, AutoGen and CrewAI for orchestration and Make.com to connect business tools. The Model Context Protocol gives models access to your APIs and data. Each agent has a narrow job, a limited set of tools and a log of what it did."
+        ],
+        [
+          "Where people stay involved",
+          "Approvals, exceptions and anything irreversible go to a person. We agree on those points during scoping, before I write any code."
+        ]
+      ],
+      "projects": [
+        23,
+        22,
+        1,
+        24,
+        8,
+        4,
+        16
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "voicebot-and-chatbot-development",
+      "title": "Voicebots and chatbots",
+      "description": "Assistants that answer calls and messages day and night, on your website and on the phone.",
+      "metaTitle": "Voicebot and AI Chatbot Development",
+      "metaDescription": "I build AI voicebots and chatbots with Twilio, Vapi, ElevenLabs and Whisper. One platform I built handles 5,000+ conversations a month.",
+      "lead": "Customers call after hours and leave when nobody answers. I build assistants that pick up, work out what the caller needs, and either finish the task or pass it to the right person.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "You lose leads outside office hours, or most of your support questions repeat. It also suits outbound work such as candidate screening and appointment scheduling."
+        ],
+        [
+          "How I build it",
+          "Phone systems run on Twilio, with Vapi or ElevenLabs for speech and Whisper for transcription. Chat runs on your site or in your product. Both use the same knowledge base, so callers and visitors get the same answer."
+        ],
+        [
+          "What happens when it doesn't know",
+          "It says so and hands over with the conversation attached, so your customer doesn't have to explain it all again."
+        ]
+      ],
+      "projects": [
+        34,
+        3,
+        14,
+        36,
+        37,
+        22,
+        11
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "ai-saas-development",
+      "title": "Complete AI SaaS products",
+      "description": "The whole product: interface, accounts, payments, AI features, background jobs and cloud deployment.",
+      "metaTitle": "AI SaaS Development, From Idea to Launch",
+      "metaDescription": "I build AI SaaS products on my own: interface, backend, payments, AI features, deployment and support. FastAPI, Django, React and Next.js.",
+      "lead": "A working model still needs sign-up, payments and an interface before anyone can buy it. I build all of that, so you launch with something customers can use and pay for.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "You have a product idea or a working prototype and no engineering team. Or you'd rather not coordinate a designer, two developers and an AI consultant."
+        ],
+        [
+          "How I build it",
+          "React or Next.js at the front, FastAPI or Django behind it, PostgreSQL or MongoDB for data and Celery for background work. I plan sign-up, payments, multi-tenant accounts and per-customer AI costs from the start."
+        ],
+        [
+          "What you own at the end",
+          "You own the source code, the documentation and the deployment. If you hire a team later, they'll have what they need to take over."
+        ]
+      ],
+      "projects": [
+        23,
+        13,
+        14,
+        15,
+        25,
+        9,
+        30,
+        33,
+        37,
+        40
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "llm-fine-tuning",
+      "title": "Model training and fine-tuning",
+      "description": "Open-weight models adapted to your data, plus custom machine learning for language, vision and forecasting.",
+      "metaTitle": "LLM Fine-Tuning and Custom Model Training",
+      "metaDescription": "I fine-tune LLaMA and Gemma with Unsloth and Hugging Face, and train custom NLP, computer vision and time series models.",
+      "lead": "Sometimes an off-the-shelf API costs too much at volume, is too general for your field, or isn't allowed to see your data. In those cases it can pay to train your own model.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "You need a consistent format or specialist vocabulary, a lower cost per request, or a model that runs on your own servers. If better prompts or retrieval would solve it, I'll recommend those first."
+        ],
+        [
+          "How I build it",
+          "I fine-tune LLaMA, Gemma and other open-weight models with Unsloth and Hugging Face. For forecasting, vision and classification I train smaller models in PyTorch, TensorFlow and scikit-learn."
+        ],
+        [
+          "My background in this",
+          "My degree is in Computational Physics, and my thesis compared classical and quantum LSTM networks. I'm a co-author of the arXiv preprint that came out of it."
+        ]
+      ],
+      "projects": [
+        20,
+        19,
+        6,
+        21
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "ai-deployment-and-mlops",
+      "title": "Deployment, monitoring and cost control",
+      "description": "For AI systems that already exist: containers, automated releases, evaluation, monitoring and lower model bills.",
+      "metaTitle": "AI Deployment, MLOps and LLM Cost Control",
+      "metaDescription": "I deploy and maintain AI systems with Docker, CI/CD, AWS, GCP and Azure, and handle evaluation, monitoring and LLM running costs.",
+      "lead": "Many AI projects stall somewhere between a good demo and a system customers can rely on. I can take over at that point and get yours live.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "Your prototype works on one laptop, releases are manual, or the monthly model bill keeps surprising you."
+        ],
+        [
+          "How I build it",
+          "I package services with Docker and release them through GitHub Actions to AWS, GCP, Azure or Vercel. Evaluation runs in the release pipeline, so a change that makes answers worse is stopped before users see it."
+        ],
+        [
+          "Keeping costs down",
+          "Model cost depends on tokens, calls and price. I measure each one per feature and per customer, then bring it down with caching, smaller models and shorter prompts where quality allows."
+        ]
+      ],
+      "projects": [
+        23,
+        26,
+        13,
+        22
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "mobile-app-development",
+      "title": "Mobile apps and games",
+      "description": "Android and iPhone apps from one codebase, including small games and learning apps for children.",
+      "metaTitle": "Mobile App Development",
+      "metaDescription": "I build Android and iPhone apps with React Native and Expo, including small games and learning apps for children, and the backend behind them.",
+      "lead": "I build the app, the backend behind it and the release. There are two small demos further down this page that you can play right now.",
+      "sections": [
+        [
+          "When this is the right choice",
+          "Your users need the app to work offline, or they'd miss an email but not a notification. If a website that works well on a phone would do the job, I'll say so, because it costs less to build and update."
+        ],
+        [
+          "How I build it",
+          "I use React Native with Expo, so Android and iPhone share one codebase. Behind it I usually put FastAPI or Next.js with PostgreSQL. In Homepenny, a money diary I built this way, records stay on the person's device unless they turn on syncing."
+        ],
+        [
+          "Apps for children",
+          "I put one task on the screen at a time, with big buttons and no penalty for a wrong answer. We agree early on what data the app collects, because the US and Europe both have strict rules on children's data."
+        ]
+      ],
+      "projects": [
+        31
+      ]
+    }
   ],
   "projects": [
-    { "id": 1, "title": "Agent Analysis System", "problem": "Enterprise team wasting hours on manual data analysis reports", "solution": "Multi-agent AI platform: autonomous agents handle ingestion, reasoning, and report generation end-to-end", "tags": ["AbacusAI", "LangGraph", "Python", "Multi-Agent", "LLMs"], "impact": "70% reduction in manual analysis time", "year": "2025" },
-    { "id": 2, "title": "Permit Signal Insights", "problem": "Real estate analysts spending days researching property permit data", "solution": "AI-powered intelligence platform using BigQuery pipelines and LLM summarization agents for automated insights", "tags": ["BigQuery", "Gemini", "Python", "Data Pipelines", "RAG"], "impact": "50% reduction in research time", "year": "2025" },
-    { "id": 3, "title": "Chat-Bot & Voice-Bot Platform", "problem": "Business losing leads outside office hours with no 24/7 support", "solution": "Production AI communication platform with LLM conversations, Twilio telephony, and Vapi voice synthesis", "tags": ["LLMs", "Twilio", "Vapi", "Django", "FastAPI"], "impact": "Deployed live, 24/7 customer handling", "year": "2024" },
-    { "id": 4, "title": "Pen Testing Agent Platform", "problem": "Security team running manual vulnerability assessments taking days per client", "solution": "AI-driven agents that autonomously run penetration testing workflows and generate structured security reports", "tags": ["FastAPI", "LangChain", "OpenAI", "PostgreSQL", "Agentic AI"], "impact": "Fully automated security cycles", "year": "2025" },
-    { "id": 5, "title": "Multimodal RAG Chatbot", "problem": "Users needing answers from mixed sources (PDFs, images, web, sketches) in one interface", "solution": "Versatile RAG chatbot handling images, documents, drawings, and real-time web search for contextually grounded answers", "tags": ["RAG", "GPT-4o", "LLaMA 3", "Computer Vision", "Web Search"], "impact": "Multi-source fusion across all modalities", "year": "2024" },
-    { "id": 6, "title": "Creator Ranking System", "problem": "Platform needing to identify high-potential creators from social media at scale", "solution": "AI system combining NLP and computer vision to analyze profiles, posts, interactions, and visual content for predictive ranking", "tags": ["NLP", "LSTM", "Computer Vision", "ML", "Recommender Systems"], "impact": "Multi-modal social intelligence at scale", "year": "2023" },
-    { "id": 7, "title": "Medical Document Intelligence", "problem": "Hospital staff spending hours manually extracting and categorizing data from patient records and clinical reports", "solution": "AI system using LLMs and vector search to extract, classify, and summarize clinical documents with field-level accuracy", "tags": ["GPT-4o", "LangChain", "FastAPI", "PostgreSQL", "Healthcare AI"], "impact": "80% reduction in document processing time", "year": "2024" },
-    { "id": 8, "title": "Insurance Claims Automation", "problem": "Insurance firm processing 500+ claims per week manually, causing slow approvals and high error rates", "solution": "Agentic AI workflow that reads claim documents, validates against policy rules, flags anomalies, and routes intelligently to adjusters", "tags": ["LangGraph", "OpenAI", "FastAPI", "MongoDB", "Agentic AI"], "impact": "65% faster claims processing", "year": "2025" },
-    { "id": 9, "title": "Financial Intelligence Platform", "problem": "FinTech firm needing real-time insights from earnings reports, SEC filings, and market news across hundreds of assets", "solution": "AI analytics platform combining RAG over financial documents with live market data feeds for automated reporting and smart alerts", "tags": ["RAG", "GPT-4o", "BigQuery", "React", "Next.js"], "impact": "Real-time insights across 500+ assets", "year": "2025" },
-    { "id": 10, "title": "Academic AI Tutor", "problem": "EdTech startup needing personalized AI tutoring that adapts per student across subjects without expensive human tutors", "solution": "Adaptive tutoring platform with LLM-powered Q&A, PDF curriculum ingestion, quiz generation, and per-student progress tracking", "tags": ["RAG", "LLaMA 3", "Next.js", "FastAPI", "EdTech AI"], "impact": "3x engagement vs traditional e-learning", "year": "2024" },
-    { "id": 11, "title": "Colibri Purchase Advisor", "problem": "Online store losing sales to shoppers who could not find the right product and gave up before asking a human", "solution": "RAG product advisor over the live catalogue, using vector search for context-aware suggestions and persistent memory so a conversation picks up where it left off", "tags": ["Python", "FAISS", "AbacusAI", "Vector Search", "RAG"], "impact": "Faster customer query resolution", "year": "2024" },
-    { "id": 12, "title": "Construction Plan Analysis", "problem": "Estimators reading construction drawings by hand to pull materials, dimensions and quantities off every plan set", "solution": "RAG tool over uploaded PDF plans with two modes: fast vector search for quick lookups, and full-document deep analysis when a takeoff has to be exhaustive", "tags": ["RAG", "FAISS", "Claude", "Sentence Transformers", "Streamlit"], "impact": "Measurements and specs pulled straight from the plans", "year": "2026" }
+    {
+      "id": 22,
+      "year": "",
+      "title": "Recruitment and Customer Lifecycle Automation (Recruiting NOW)",
+      "period": "Jul 2026 to present",
+      "problem": "A German recruiting company runs six regional job portals, and its staff were doing much of the candidate follow-up and customer care by hand",
+      "solution": "A set of automations that connect its CRM, database, AI and email. They cover candidate screening, customer onboarding and customer retention",
+      "impact": "1,200 customer accounts scored every day",
+      "tags": [
+        "Make.com",
+        "Salesforce",
+        "BigQuery",
+        "OpenAI",
+        "Retell AI",
+        "Airtable",
+        "FastAPI",
+        "Playwright",
+        "Supabase",
+        "Next.js"
+      ],
+      "highlights": [
+        "Candidate pre-qualification has been live since September 2026. After the AI phone screening it collects CVs, sends reminders, retries, and handles status and rejection emails",
+        "Candidate status changes now arrive through one webhook, where each campaign used to have its own trigger",
+        "I reworked the daily health score for about 1,200 customers with Salesforce, BigQuery and NPS data. At-risk customers get a follow-up task",
+        "A won Salesforce deal turns into a company profile, job ads and user accounts. A full test run took about 5 minutes",
+        "Where a job portal had no API, a FastAPI and Playwright service scans career pages and posts the jobs",
+        "The client approves and manages job ads in a German and English Next.js app, deployed with Vercel and GitHub Actions",
+        "Still in progress: a PostgreSQL scoring engine for upsell opportunities, and self-service contract cancellation connected to Salesforce"
+      ],
+      "hook": "Every day 1,200 customers are checked, and the ones at risk land on someone's task list."
+    },
+    {
+      "id": 23,
+      "year": "",
+      "title": "AI Deal-Sourcing and Target Intelligence Platform (EMIS)",
+      "period": "Aug 2026 to Dec 2026",
+      "problem": "A financial advisory client wanted to find private North American companies that may be ready for acquisition before they hire a banker",
+      "solution": "A platform that researches companies, finds the CEO and CFO, and scores each company against the client's ideal customer rules. Every result is marked as verified or needing human review",
+      "impact": "8 stages, from first lead to deal brief",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "Next.js",
+        "TypeScript",
+        "Claude",
+        "HubSpot",
+        "Docker",
+        "AWS"
+      ],
+      "highlights": [
+        "The pipeline runs from lead generation through screening, ownership research, valuation, signal detection, scoring and contacts to a deal brief",
+        "AI does the web research and fixed rules do the scoring, so you can trace each ranking to its evidence",
+        "A buying signal only counts if it has an event date and a working source URL",
+        "It pulls from Apollo, SEC EDGAR and HubSpot, and searches through SearXNG, Serper, Tavily and Claude",
+        "Spend caps are checked before every paid call, and usage is tracked by run and provider",
+        "There are five user roles, scheduled daily runs, email alerts, Excel exports and versioned results",
+        "I traced slow pages to back-to-back database queries, each adding about 255 ms",
+        "It is deployed to UAT on AWS ECS Fargate with CodeBuild. The backend has about 190 API endpoints and more than 1,500 test functions"
+      ],
+      "hook": "Find the company before it hires a banker."
+    },
+    {
+      "id": 13,
+      "title": "Clinical Audio-to-Notes API (Pixadent AI)",
+      "problem": "Dentists were spending hours after appointments writing up clinical notes",
+      "solution": "A multi-tenant API that turns dental and medical recordings into structured clinical notes, and tracks usage and cost for each organization",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "AWS",
+        "OpenAI",
+        "Groq",
+        "Next.js",
+        "Docker"
+      ],
+      "impact": "75% less time spent on clinical documentation",
+      "year": "",
+      "period": "Mar 2026 to Aug 2026",
+      "highlights": [
+        "I built the proof of concept and web interface first, then turned it into a multi-tenant API",
+        "Clinics can use the default notes or their own templates, and update existing notes by voice",
+        "It handles organizations, API keys, usage reports and cost tracking",
+        "Dental terms are corrected while the note is being generated",
+        "I tested it with 21 concurrent requests across seven clinical specialties, and all of them returned successfully",
+        "I also compared models for safety. Given 20 unknown terms, the one I recommended invented replacements for 2; the existing one did it for all 20"
+      ],
+      "hook": "Record the appointment, and the clinical note is drafted for you."
+    },
+    {
+      "id": 15,
+      "title": "Insurance Renewal Automation (CrossGrove)",
+      "problem": "Insurance brokers were retyping group policy documents by hand to compare renewals and quotes across carriers",
+      "solution": "A backend that turns group insurance documents into spreadsheets and client reports a broker can use. It combines LLM extraction with table parsing, and falls back to fixed rules on difficult layouts",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "MongoDB",
+        "Gemini",
+        "Groq",
+        "OpenCV",
+        "AWS",
+        "Docker"
+      ],
+      "impact": "7 insurance carriers handled in one workflow",
+      "year": "",
+      "period": "Dec 2025 to Oct 2026",
+      "highlights": [
+        "It began as OCR and LLM experiments and is now a modular backend with about 50 endpoints",
+        "There are workflows for renewals, negotiated rates, competing quotations and benefit summaries",
+        "It reads documents from Canada Life, Sun Life, Desjardins, Empire Life, Manulife, RBC and Blue Cross",
+        "It calculates premiums and produces side-by-side tender spreadsheets and formatted Word reports",
+        "Behind that are background processing, status tracking, LLM fallbacks, file verification, S3 storage and JWT access control"
+      ],
+      "hook": "Seven insurers, each with its own document layout, end up in one spreadsheet."
+    },
+    {
+      "id": 14,
+      "title": "AI Recruitment Platform (AI HR Flow)",
+      "problem": "Recruiters were spending weeks screening resumes, phoning candidates and scheduling interviews",
+      "solution": "A hiring platform that imports jobs, reads and scores resumes, interviews candidates by AI voice and books the interviews",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "ElevenLabs",
+        "Docker"
+      ],
+      "impact": "50% shorter recruitment cycle",
+      "year": "",
+      "period": "Nov 2025 to Jul 2026",
+      "highlights": [
+        "The PDF parser pulls 14 structured fields from a resume, even a scanned one",
+        "Candidates are scored on 8 dimensions, and a person can review and override the score",
+        "It works with OpenAI, Anthropic, Gemini, Grok and Groq models",
+        "ElevenLabs runs the voice interviews. Transcripts are automatic, and it spots availability conflicts",
+        "Scheduling goes through Google Calendar, Meet, Sheets and Gmail",
+        "Admins, HR and interviewers each have a portal, with bulk upload, prompt versioning and cost analytics",
+        "Security covers httpOnly cookie authentication, token revocation, OTP verification and encrypted API keys"
+      ],
+      "hook": "The AI reads the resumes, holds the first interview by voice and books the next one."
+    },
+    {
+      "id": 24,
+      "year": "",
+      "title": "SEO Content Automation (GreensPicks)",
+      "period": "Jun 2026 to Nov 2026",
+      "problem": "Every travel article had to be researched, fact-checked and drafted by hand",
+      "solution": "A workflow that takes a topic from a spreadsheet and leaves a researched travel article draft in WordPress",
+      "impact": "From spreadsheet topic to WordPress draft",
+      "tags": [
+        "Make.com",
+        "Claude",
+        "Python",
+        "Google Sheets",
+        "WordPress",
+        "Travelpayouts"
+      ],
+      "highlights": [
+        "It analyzes the topic, looks up flight fares, does the research, writes the SEO brief and the article, and creates the draft",
+        "Quotes supplied by the AI are checked against the source page and removed if they aren't there",
+        "It flags unsupported figures and guards against dead internal links",
+        "Affiliate tracking works per article",
+        "I designed a duplicate-topic check from 313 published posts"
+      ],
+      "hook": "Type a topic into a spreadsheet and find the article waiting in WordPress."
+    },
+    {
+      "id": 25,
+      "year": "",
+      "title": "AI Estimation and Proposal Generator (SaleFlow)",
+      "period": "Jul 2026",
+      "problem": "When an estimate was due, the ticket details, attachments and meeting recordings were scattered across tools",
+      "solution": "An app that turns Jira tickets and client meetings into engineering handoff documents, estimates and proposals",
+      "impact": "Publishes estimates and proposals back to Jira",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "Vite",
+        "Groq",
+        "Whisper",
+        "Jira",
+        "Docker"
+      ],
+      "highlights": [
+        "Ticket text, comments, attachments and meeting recordings all go into one AI context",
+        "From that it writes summaries, client questions, replies, estimates, and proposals with architecture diagrams",
+        "People can edit everything. It keeps version history and publishes Excel and Word files back to Jira",
+        "I also built Claude Code skills that produce estimates and project plans without the app"
+      ],
+      "hook": "Tickets and meeting recordings go in. An estimate and a proposal come out."
+    },
+    {
+      "id": 29,
+      "title": "Law Bot",
+      "year": "2026",
+      "problem": "Pakistani statutes and court judgments are spread across many sources, and people search them in English, Urdu and Roman Urdu",
+      "solution": "A legal research platform that answers questions from Pakistani statutes and court judgments, and helps lawyers build case files",
+      "impact": "Legal answers in English, Urdu and Roman Urdu",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "Next.js",
+        "Groq",
+        "Docker"
+      ],
+      "highlights": [
+        "Scrapers collect federal and provincial law, judgments, tribunal decisions and gazettes",
+        "Lawyers can build a case file with precedents, then draft and review documents in the same place",
+        "Clients get plain explanations and their own portal",
+        "It also has a lawyer marketplace with escrow bookings and dispute resolution"
+      ],
+      "access": "Private (client deliverable)",
+      "hook": "Ask Pakistani law a question in Roman Urdu."
+    },
+    {
+      "id": 30,
+      "title": "Tax Bot",
+      "year": "2026",
+      "problem": "Salaried taxpayers in Pakistan have to work out which tax they can claim back, then file the return themselves",
+      "solution": "A tax tracker that runs all year, computes the balance on current FBR slabs and walks people through filing their own return on IRIS",
+      "impact": "Tracks tax all year and guides the filing",
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Groq",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "It separates tax that can be claimed from sales tax that can't",
+        "The wealth statement is built from the same records, and it reconciles",
+        "It can read receipts from a photo",
+        "It only gives guidance, so people file and pay for themselves"
+      ],
+      "access": "Private (client deliverable)",
+      "hook": "Know what tax you can claim back before the deadline."
+    },
+    {
+      "id": 31,
+      "title": "Homepenny, a mobile money diary",
+      "year": "2026",
+      "problem": "Households track spending, bills, loans and family events in separate places, or don't track them at all",
+      "solution": "A private money diary for daily spending, bills, loans, to-dos, weddings and tax records, starting with Pakistan, India and Bangladesh",
+      "impact": "Ten languages, on Android and Windows",
+      "tags": [
+        "TypeScript",
+        "Expo",
+        "Next.js"
+      ],
+      "highlights": [
+        "Records stay on the person's device unless they turn on syncing",
+        "It has a calendar, chat, bill reading and a tax estimate",
+        "The app is free for every user"
+      ],
+      "access": "Private (client deliverable)",
+      "hook": "The wedding, the electricity bill and the loan, in one private diary."
+    },
+    {
+      "id": 32,
+      "title": "Axiom",
+      "year": "2026",
+      "problem": "Good interactive lessons for physics, math, chemistry, computer science and AI are scattered over many websites",
+      "solution": "One learning platform for all five, where you can read about a concept, follow its math and then take a simulation apart",
+      "impact": "2,009 concepts, each with a simulation or diagram",
+      "tags": [
+        "TypeScript"
+      ],
+      "highlights": [
+        "The pendulum solves the full nonlinear equation with RK4 and shows where the small-angle shortcut fails",
+        "The neural network demo runs real backpropagation in the browser",
+        "The B+ tree splits its nodes the way a database would",
+        "The full-length articles are still being written"
+      ],
+      "access": "Private (client deliverable)",
+      "hook": "Physics you can take apart with your mouse."
+    },
+    {
+      "id": 33,
+      "title": "School Management System",
+      "year": "2026",
+      "problem": "Schools and colleges often keep their records in spreadsheets, paper registers and separate tools",
+      "solution": "One web application for a school, college or university, from admissions and exams to fees, payroll and transport",
+      "impact": "Runs a whole school from one application",
+      "tags": [
+        "Next.js",
+        "React",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "highlights": [
+        "The database has 147 models covering academics, finance, HR and campus operations",
+        "Parents and students get a portal with progress and report cards",
+        "It keeps an audit trail"
+      ],
+      "access": "Private (client deliverable)",
+      "hook": "Admissions, exams, fees and the school bus in one place."
+    },
+    {
+      "id": 26,
+      "year": "",
+      "title": "Security and Architecture Audit",
+      "period": "Aug 2026",
+      "problem": "A four-repository app that handles sensitive health data needed an independent review",
+      "solution": "A read-only audit of its scoring logic, access control, privacy, infrastructure and developer handover",
+      "impact": "39 ranked risks and a 23-step roadmap",
+      "tags": [
+        "Node.js",
+        "AWS",
+        "Application security",
+        "Data protection"
+      ],
+      "highlights": [
+        "I delivered 39 ranked risks, 25 quick wins and a 23-step roadmap",
+        "I reviewed authentication, database access and the handling of sensitive data in depth",
+        "I ran the system in an isolated sandbox so I never had to change its source"
+      ],
+      "hook": "They asked if their health data was safe. I came back with 39 risks, ranked."
+    },
+    {
+      "id": 27,
+      "year": "",
+      "title": "AI Agent Benchmark Tasks (Terminus)",
+      "period": "Jun 2026 to Jul 2026",
+      "problem": "To evaluate AI agents you need hard tasks that can be graded automatically",
+      "solution": "Coding tasks with specifications, reference solutions, tests and grading rubrics",
+      "impact": "Hard coding tasks that grade themselves",
+      "tags": [
+        "C",
+        "Python",
+        "Docker",
+        "Algorithms",
+        "Cryptography"
+      ],
+      "highlights": [
+        "One asks for a regex engine that resists denial-of-service patterns",
+        "Another is an audit-log verifier that uses Ed25519 signatures, hash chains and Merkle trees",
+        "Others cover binary repetition analysis and stochastic epidemic simulation"
+      ],
+      "hook": "Coding problems made to be hard for AI agents."
+    },
+    {
+      "id": 7,
+      "title": "Medical Document Intelligence",
+      "problem": "Hospital staff were spending hours pulling data out of patient records and clinical reports and sorting it by hand",
+      "solution": "A system that uses LLMs and vector search to classify and summarize clinical documents and pull out individual fields",
+      "tags": [
+        "GPT-4o",
+        "LangChain",
+        "FastAPI",
+        "PostgreSQL",
+        "Healthcare AI"
+      ],
+      "impact": "80% less time spent processing documents",
+      "year": "2024",
+      "hook": "Staff now spend 80% less time pulling data out of patient records."
+    },
+    {
+      "id": 1,
+      "title": "Agent Analysis System",
+      "problem": "An enterprise team was losing hours to manual data analysis reports",
+      "solution": "A group of agents that take in the data, reason over it and write the report without manual steps",
+      "tags": [
+        "AbacusAI",
+        "LangGraph",
+        "Python",
+        "Multi-Agent",
+        "LLMs"
+      ],
+      "impact": "70% less time on manual analysis",
+      "year": "2025",
+      "hook": "A team lost hours to its data reports. Agents now do 70% of that work."
+    },
+    {
+      "id": 8,
+      "title": "Insurance Claims Automation",
+      "problem": "An insurance firm processed 500+ claims a week by hand, with slow approvals and high error rates",
+      "solution": "An agent workflow that reads claim documents, checks them against policy rules, flags anomalies and sends each claim to the right adjuster",
+      "tags": [
+        "LangGraph",
+        "OpenAI",
+        "FastAPI",
+        "MongoDB",
+        "Agentic AI"
+      ],
+      "impact": "65% faster claims processing",
+      "year": "2025",
+      "hook": "500+ claims a week used to be read by hand."
+    },
+    {
+      "id": 3,
+      "title": "Chat-Bot & Voice-Bot Platform",
+      "problem": "A business was losing leads outside office hours because nobody was there to answer",
+      "solution": "A production chat and phone platform that uses LLMs for conversation, Twilio for calls and Vapi for the voice",
+      "tags": [
+        "Twilio",
+        "Vapi",
+        "ElevenLabs",
+        "Django",
+        "FastAPI"
+      ],
+      "impact": "5,000+ conversations a month, answered 24/7",
+      "year": "2024",
+      "hook": "5,000+ conversations a month, answered day and night."
+    },
+    {
+      "id": 4,
+      "title": "Pen Testing Agent Platform",
+      "problem": "A security team's manual vulnerability assessments took days per client",
+      "solution": "AI agents that run penetration testing workflows on their own and write structured security reports",
+      "tags": [
+        "FastAPI",
+        "LangChain",
+        "OpenAI",
+        "PostgreSQL",
+        "Agentic AI"
+      ],
+      "impact": "50% shorter manual analysis cycles",
+      "year": "2025",
+      "hook": "Security tests took days per client. AI agents cut the manual analysis in half."
+    },
+    {
+      "id": 2,
+      "title": "Permit Signal Insights",
+      "problem": "Real estate analysts were spending days researching property permit data",
+      "solution": "A platform that runs permit data through BigQuery pipelines and has LLM agents summarize what matters",
+      "tags": [
+        "BigQuery",
+        "Gemini",
+        "Python",
+        "Data Pipelines",
+        "RAG"
+      ],
+      "impact": "50% less research time",
+      "year": "2025",
+      "hook": "Building permits show where a city is heading. This reads them for you."
+    },
+    {
+      "id": 9,
+      "title": "Financial Intelligence Platform",
+      "problem": "A FinTech firm needed up-to-the-minute information from earnings reports, SEC filings and market news on hundreds of assets",
+      "solution": "An analytics platform that combines RAG over financial documents with live market data, then writes reports and sends alerts",
+      "tags": [
+        "RAG",
+        "GPT-4o",
+        "BigQuery",
+        "React",
+        "Next.js"
+      ],
+      "impact": "Real-time reporting on 500+ assets",
+      "year": "2025",
+      "hook": "Earnings, filings and news on 500+ assets, read as they come in."
+    },
+    {
+      "id": 16,
+      "title": "GuardianAI",
+      "problem": "Suicide and abuse risk in a conversation has to be spotted quickly enough to get the person help",
+      "solution": "A prevention platform where several agents detect triggers, classify intent and route crises to people who can respond",
+      "tags": [
+        "FastAPI",
+        "LangGraph",
+        "Weaviate",
+        "Claude"
+      ],
+      "impact": "Watches around the clock and routes to responders",
+      "year": "",
+      "hook": "Some messages can't wait until morning. This one listens for them."
+    },
+    {
+      "id": 5,
+      "title": "Multimodal RAG Chatbot",
+      "problem": "People needed answers from PDFs, images, web pages and sketches without switching between tools",
+      "solution": "A RAG chatbot that reads images, documents and drawings, and searches the web in real time",
+      "tags": [
+        "RAG",
+        "GPT-4o",
+        "LLaMA 3",
+        "Computer Vision",
+        "Web Search"
+      ],
+      "impact": "One chat for PDFs, images, sketches and the web",
+      "year": "2024",
+      "hook": "Show it a sketch, a PDF or a web page, then ask."
+    },
+    {
+      "id": 12,
+      "title": "Construction Plan Analysis",
+      "problem": "Estimators were reading construction drawings by hand to pull materials, dimensions and quantities from every plan set",
+      "solution": "A RAG tool for uploaded PDF plans. It has a fast vector search for quick lookups and a slower full-document analysis for when a takeoff has to be exhaustive",
+      "tags": [
+        "RAG",
+        "FAISS",
+        "Claude",
+        "Sentence Transformers",
+        "Streamlit"
+      ],
+      "impact": "Reads measurements and specs straight off the plans",
+      "year": "2026",
+      "link": "https://github.com/Ibtasam-Ahmad/Construction_RAG_BOT",
+      "hook": "Ask the building plan a question and get the measurement."
+    },
+    {
+      "id": 11,
+      "title": "Colibri Purchase Advisor",
+      "problem": "An online store was losing shoppers who couldn't find the right product and gave up before asking anyone",
+      "solution": "A product advisor that searches the live catalog and remembers the conversation, so a shopper can pick up where they left off",
+      "tags": [
+        "Python",
+        "FAISS",
+        "AbacusAI",
+        "Vector Search",
+        "RAG"
+      ],
+      "impact": "Searches the live catalog and remembers the chat",
+      "year": "2024",
+      "hook": "Shoppers who can't find the right product get to ask, and get an answer."
+    },
+    {
+      "id": 10,
+      "title": "Academic AI Tutor",
+      "problem": "An EdTech startup wanted tutoring that adapts to each student in every subject, without the cost of human tutors",
+      "solution": "A tutoring platform that reads the PDF curriculum, answers questions, writes quizzes and tracks each student's progress",
+      "tags": [
+        "RAG",
+        "LLaMA 3",
+        "Next.js",
+        "FastAPI",
+        "EdTech AI"
+      ],
+      "impact": "3x the engagement of traditional e-learning",
+      "year": "2024",
+      "hook": "A tutor that has read the curriculum and tracks how each student is doing."
+    },
+    {
+      "id": 19,
+      "title": "ForecastAI",
+      "problem": "Stock forecasts from a single model were too noisy to act on",
+      "solution": "A mix of Random Forest, LSTM, ARIMA and Prophet models, with an LLM that explains each forecast in plain language",
+      "tags": [
+        "Next.js",
+        "FastAPI",
+        "TensorFlow",
+        "LSTM",
+        "LangChain",
+        "AWS"
+      ],
+      "impact": "6 to 12% better prediction accuracy",
+      "year": "",
+      "hook": "Four forecasting models, and an LLM that explains the result in plain words."
+    },
+    {
+      "id": 20,
+      "title": "LLaMA 3.2 fine-tuning on PDFs",
+      "problem": "Prompting alone couldn't get a general-purpose model to answer reliably from one set of documents",
+      "solution": "A pipeline that turns PDFs into training data and adapts LLaMA 3.2 to them with Unsloth (LoRA)",
+      "tags": [
+        "LLaMA 3",
+        "Unsloth",
+        "Hugging Face",
+        "PyTorch"
+      ],
+      "impact": "A fine-tuning recipe I can reuse on private documents",
+      "year": "",
+      "link": "https://github.com/Ibtasam-Ahmad/Finetuning_PDF_Llama3.2",
+      "hook": "Your documents become the training data for your own model."
+    },
+    {
+      "id": 17,
+      "title": "Laila Translation AI",
+      "problem": "Congregations needed live sermons in their own language, with accurate Quranic references",
+      "solution": "A khutba translation API that covers several languages, knows the domain and finds Quranic verses in real time",
+      "tags": [
+        "FastAPI",
+        "LLMs"
+      ],
+      "impact": "Translates live and finds the verse",
+      "year": "",
+      "hook": "The imam speaks Arabic, and the congregation reads along in its own language."
+    },
+    {
+      "id": 18,
+      "title": "AI Resume Analyzer",
+      "problem": "Job seekers couldn't tell whether their resume matched the roles they were applying for",
+      "solution": "A resume analyzer that uses OCR, NLP and vector search to score a resume against a job description and suggest improvements",
+      "tags": [
+        "Python",
+        "NLP",
+        "Vector Search",
+        "LLMs"
+      ],
+      "impact": "Released as a SaaS tool",
+      "year": "",
+      "link": "https://github.com/Ibtasam-Ahmad/Resume-Analyzer",
+      "hook": "See how well your resume fits the job before you apply."
+    },
+    {
+      "id": 6,
+      "title": "Creator Ranking System",
+      "problem": "A platform needed to find promising creators across a very large amount of social media",
+      "solution": "A ranking system that reads creators' profiles, posts and interactions, and uses computer vision on their images",
+      "tags": [
+        "NLP",
+        "LSTM",
+        "Computer Vision",
+        "ML",
+        "Recommender Systems"
+      ],
+      "impact": "Ranks creators on what they write and what they show",
+      "year": "2023",
+      "hook": "It finds promising creators by reading their posts and looking at their pictures."
+    },
+    {
+      "id": 21,
+      "title": "PPE Detection with YOLO",
+      "problem": "Someone had to check by eye that workers on site wore helmets, vests and other protective equipment",
+      "solution": "A YOLO model I trained to detect protective equipment in real time",
+      "tags": [
+        "YOLO",
+        "PyTorch",
+        "Python",
+        "Computer Vision"
+      ],
+      "impact": "Checks camera feeds for safety gear",
+      "year": "",
+      "link": "https://github.com/Ibtasam-Ahmad/PPE-Detection",
+      "hook": "It spots the missing helmet on camera."
+    },
+    {
+      "id": 28,
+      "title": "Wrong Parking Detection",
+      "year": "2023",
+      "problem": "Badly parked cars go unnoticed unless someone is watching the lot",
+      "solution": "A computer vision system that finds cars in camera images, works out how they are parked and raises an alert when one is parked wrongly",
+      "impact": "Alerts when a car is parked wrongly",
+      "tags": [
+        "Python",
+        "Computer Vision",
+        "Image Recognition"
+      ],
+      "link": "https://github.com/Ibtasam-Ahmad/Wrong-Car-Parking-Detection",
+      "hook": "The camera sees the badly parked car and raises the alarm."
+    },
+    {
+      "id": 34,
+      "title": "Hatif, a voice receptionist for clinics",
+      "problem": "Private clinics in Saudi Arabia miss calls in the evening and at peak times, and a small practice can't always pay for a second receptionist",
+      "solution": "A voice AI receptionist that answers in Arabic, including Saudi dialects, and books the appointment while the patient is still on the phone",
+      "impact": "Answers, books and confirms around the clock",
+      "tags": [
+        "Voice Agents",
+        "TypeScript",
+        "Google Calendar",
+        "WhatsApp"
+      ],
+      "highlights": [
+        "Patients can book, move or cancel, and it goes straight into Google Calendar or Outlook",
+        "It answers the everyday questions about opening hours, location and services",
+        "The confirmation arrives on WhatsApp"
+      ],
+      "access": "Private repository",
+      "year": "2026",
+      "hook": "It's 9 pm and the clinic is closed. A patient calls and still gets an appointment."
+    },
+    {
+      "id": 35,
+      "title": "CareVoice, check-in calls for older people",
+      "problem": "Families can't phone an elderly parent every few hours, and a missed problem at home can turn serious",
+      "solution": "The full product design for a service that makes scheduled AI wellness calls, watches for unusual phone inactivity and alerts the family when something looks wrong",
+      "impact": "Designed down to the emergency escalation",
+      "tags": [
+        "Voice Agents",
+        "Twilio",
+        "Vapi",
+        "Retell AI"
+      ],
+      "highlights": [
+        "The assistant can also phone businesses on the person's behalf",
+        "Relatives follow everything on a family dashboard",
+        "I compared Vapi, Twilio, Bland and Retell, and planned what happens when a voice provider goes down",
+        "It is at the design stage: the research, requirements and architecture are written"
+      ],
+      "access": "Private repository",
+      "year": "2026",
+      "hook": "Designed so that if a check-in call sounds wrong, the family hears about it."
+    },
+    {
+      "id": 36,
+      "title": "Restaurant order bot",
+      "problem": "Restaurants get most of their phone orders at the moment the staff have no free hands",
+      "solution": "An ordering bot that takes the order by phone and passes it to a person to confirm",
+      "impact": "Takes the order, and a person confirms it",
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "Twilio",
+        "Vapi",
+        "SQLAlchemy",
+        "Docker"
+      ],
+      "highlights": [
+        "Each restaurant signs itself up and edits its own bot's prompt",
+        "It works with Twilio, Vapi or Vonage, and with the language model the owner prefers",
+        "Owners have a dashboard, and a separate admin portal shows usage and orders for every restaurant",
+        "This is a working first version (MVP)"
+      ],
+      "access": "Private repository",
+      "year": "2026",
+      "hook": "Friday night, every table full, and the phone still gets answered."
+    },
+    {
+      "id": 37,
+      "title": "ConvoFlow, a WhatsApp chatbot platform",
+      "problem": "Customers write on WhatsApp and expect an answer now, but someone has to qualify the lead or solve the problem",
+      "solution": "A platform where many businesses can each run their own WhatsApp agent for leads, support and routine processes",
+      "impact": "Nine WhatsApp providers, switchable while it runs",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Celery",
+        "PostgreSQL",
+        "pgvector",
+        "Redis",
+        "Next.js",
+        "Kubernetes"
+      ],
+      "highlights": [
+        "Admins can switch the WhatsApp provider, language model or vector database without a new release",
+        "It is set up for Docker, Kubernetes and GitHub Actions",
+        "Logs and metrics go to Prometheus and Grafana"
+      ],
+      "access": "Private repository",
+      "year": "2026",
+      "hook": "One platform, and every business gets its own WhatsApp assistant."
+    },
+    {
+      "id": 38,
+      "title": "Musddiq, e-invoicing for Saudi Arabia",
+      "problem": "Saudi businesses covered by ZATCA Phase 2 have to send e-invoices in a strict signed format that many existing sales systems can't produce",
+      "solution": "An API that sits between a company's ERP or POS and ZATCA, and handles the invoice format, the signing, the clearance and the archive",
+      "impact": "Keeps the ERP or POS a company already has",
+      "tags": [
+        "Python",
+        "REST APIs",
+        "Docker"
+      ],
+      "highlights": [
+        "It creates the UBL XML and signs it cryptographically",
+        "Invoices are kept in a protected archive for 6 years",
+        "Smaller companies are the target, so pricing was part of the design"
+      ],
+      "access": "Private repository",
+      "year": "2026",
+      "hook": "Keep your till. Let the API deal with the tax authority."
+    },
+    {
+      "id": 39,
+      "title": "PolyDoc and SaudiDoc, document translation",
+      "problem": "People moving abroad or doing business there wait days for a first translation of their documents",
+      "solution": "Two platforms that read a scanned document, detect the language and draft the translation. SaudiDoc then sends it to an accredited translator when it has to be legally valid",
+      "impact": "A draft in minutes, then a human for the stamp",
+      "tags": [
+        "OCR",
+        "FastAPI",
+        "Next.js",
+        "PostgreSQL",
+        "Celery",
+        "Redis",
+        "Docker"
+      ],
+      "highlights": [
+        "PolyDoc covers documents for any country, and SaudiDoc follows Saudi rules",
+        "Uploaded documents are stored encrypted",
+        "The app says clearly that only a licensed translator can certify a translation"
+      ],
+      "access": "Private repository",
+      "year": "2026",
+      "hook": "Scan the paper, get a translation in minutes, and send it to a human for the stamp."
+    },
+    {
+      "id": 40,
+      "year": "2026",
+      "title": "Vendora, point of sale and inventory",
+      "hook": "Ring up the sale, and the stock count changes with it.",
+      "problem": "Many small retailers juggle a basic billing app, a spreadsheet for stock and a notebook for suppliers",
+      "solution": "A platform where a shop runs its sales, stock, suppliers, staff and reports from one dashboard",
+      "impact": "Sales, purchasing and stock in one place",
+      "tags": [
+        "FastAPI",
+        "React"
+      ],
+      "highlights": [
+        "One installation serves many stores, and each store's users, warehouses and data stay separate",
+        "Every purchase and sale updates the stock and the reports",
+        "It includes sales trends, forecasts and a chatbot for questions about the shop's data",
+        "It's also designed to take incoming phone calls by voice AI"
+      ],
+      "access": "Private repository"
+    }
   ],
   "experience": [
-    { "id": 1, "role": "Python / AI Developer", "company": "Visnext Software Solutions", "location": "Lahore, Pakistan", "period": "May 2025 - Present", "startDate": "2025-05", "description": ["Built AI pipelines including data ingestion, LLM fine-tuning (LLaMA 3.2, Unsloth), and vector indexing (FAISS, Chroma)", "Designed and deployed RAG pipelines for report generation and contextual chatbots, reducing manual reporting by 60%", "Automated property insights using BigQuery and summarization agents, improving turnaround by 40%", "Developed multi-agent AI architectures for reasoning, planning, and executing complex workflows", "Delivered SaaS/Micro-SaaS apps including resume analyzers, OCR tools, and real-time translators", "Integrated AI models into full-stack apps (Django, Flask, FastAPI)"] },
-    { "id": 2, "role": "Python / AI Developer", "company": "DigiMark Developers", "location": "Lahore, Pakistan", "period": "Mar 2024 - May 2025", "startDate": "2024-03", "endDate": "2025-05", "description": ["Delivered custom chatbots and voicebots using RAG and generative AI models deployed in production", "Designed web applications and APIs (Django REST, Flask, FastAPI) integrating AI pipelines", "Developed ML/DL workflows for NLP, CV, and time series analysis", "Applied LLMs (OpenAI, Hugging Face) for automated content creation and knowledge extraction", "Built hybrid search solutions using SQL and vector databases (Pinecone, FAISS, Chroma)"] },
-    { "id": 3, "role": "Junior Python / AI Developer", "company": "Expert System Solution", "location": "Lahore, Pakistan", "period": "Aug 2023 - Mar 2024", "startDate": "2023-08", "endDate": "2024-03", "description": ["Developed AI solutions with Python/Django, NumPy, Pandas, scikit-learn, Keras, PyTorch", "Delivered OCR and LSTM-based prediction tools automating manual data tasks", "Contributed to database-backed AI apps using SQL/MySQL"] },
-    { "id": 4, "role": "AI Intern", "company": "ZS Study Advisors", "location": "Lahore, Pakistan", "period": "Jul 2023 - Aug 2023", "startDate": "2023-07", "endDate": "2023-08", "description": ["Implemented prototype AI solutions for NLP and CV tasks", "Supported early-stage adoption of automation in operations"] },
-    { "id": 5, "role": "Demonstrator", "company": "CHEP, University of the Punjab", "location": "Lahore, Pakistan", "period": "Sep 2022 - Jul 2023", "startDate": "2022-09", "endDate": "2023-07", "description": ["Guided students in FYPs, assignments, and AI/physics projects", "Assisted with grading, classroom projects, and hands-on demonstrations"] }
+    {
+      "id": 1,
+      "role": "Senior AI/ML Engineer",
+      "company": "Visnext Software Solutions",
+      "location": "Lahore, Pakistan",
+      "period": "Nov 2025 to present",
+      "startDate": "2025-11",
+      "description": [
+        "Built enterprise RAG pipelines with a fine-tuned Gemma (Unsloth) and FAISS and Chroma indexes, which cut manual reporting by 60% for 5+ enterprise clients",
+        "Built multi-agent systems with LangChain and AutoGen that plan and carry out tasks on their own",
+        "Connected LLMs to external APIs and data with the Model Context Protocol, function calling and tool orchestration",
+        "Delivered PixadentAI, AI HR Flow Automation and CrossGroveAI independently. Clinical documentation time fell by 75% and the recruitment cycle by 50%"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Python / AI Developer",
+      "company": "Infolyze Solutions",
+      "location": "Lahore, Pakistan",
+      "period": "May 2025 to Nov 2025",
+      "startDate": "2025-05",
+      "endDate": "2025-11",
+      "description": [
+        "Built chatbots and multimodal RAG report generation for enterprise document Q&A and summaries",
+        "Shipped chatbots and voicebots that handle 5,000+ conversations a month (Twilio, Vapi, ElevenLabs)",
+        "Automated property insights with BigQuery and Gemini, which cut analysis turnaround by 40%"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "AI Developer",
+      "company": "DigiMark Developers",
+      "location": "Lahore, Pakistan",
+      "period": "Mar 2024 to May 2025",
+      "startDate": "2024-03",
+      "endDate": "2025-05",
+      "description": [
+        "Put RAG chatbots and voicebots into production on OpenAI, Claude and Hugging Face models",
+        "Designed APIs with Django REST, Flask and FastAPI, and used hybrid SQL and vector search to make retrieval more precise",
+        "Built the Laila khutba translation API, which finds Quranic verses in real time"
+      ]
+    },
+    {
+      "id": 4,
+      "role": "Junior Python / AI Developer",
+      "company": "Expert System Solution",
+      "location": "Lahore, Pakistan",
+      "period": "Aug 2023 to Mar 2024",
+      "startDate": "2023-08",
+      "endDate": "2024-03",
+      "description": [
+        "Built NLP, OCR and computer vision systems with PyTorch, Keras and scikit-learn",
+        "Used YOLO to detect protective equipment, parking violations and railway obstacles"
+      ]
+    },
+    {
+      "id": 5,
+      "role": "AI Intern",
+      "company": "ZS Study Advisors",
+      "location": "Lahore, Pakistan",
+      "period": "Jul 2023 to Aug 2023",
+      "startDate": "2023-07",
+      "endDate": "2023-08",
+      "description": [
+        "Built AI prototypes for NLP and computer vision tasks"
+      ]
+    },
+    {
+      "id": 6,
+      "role": "Demonstrator",
+      "company": "CHEP, University of the Punjab",
+      "location": "Lahore, Pakistan",
+      "period": "Sep 2022 to Jul 2023",
+      "startDate": "2022-09",
+      "endDate": "2023-07",
+      "description": [
+        "Helped 50+ students with final-year projects and with their AI and physics coursework"
+      ]
+    },
+    {
+      "id": 7,
+      "role": "Graphic Designer (part-time)",
+      "company": "Coding Strom Software Technologies",
+      "location": "Remote, Pakistan",
+      "period": "Jul 2021 to Dec 2021",
+      "startDate": "2021-07",
+      "endDate": "2021-12",
+      "description": []
+    },
+    {
+      "id": 8,
+      "role": "Frontend Developer (part-time)",
+      "company": "IT Innovation Software Technology",
+      "location": "Remote, Pakistan",
+      "period": "Jan 2021 to Jun 2021",
+      "startDate": "2021-01",
+      "endDate": "2021-06",
+      "description": []
+    }
   ],
   "publications": [
-    { "id": 1, "title": "Comparative Study of Long Short-Term Memory (LSTM) and Quantum Long Short-Term Memory (QLSTM): Prediction of Stock Market Movement", "authors": "Mahmood, Tariq., Ahmad, Ibtasam., Ansar, M. M. Z., Darwish, J. A., & Sherwani, R. A. K.", "authorList": ["Tariq Mahmood", "Ibtasam Ahmad", "M. M. Z. Ansar", "J. A. Darwish", "R. A. K. Sherwani"], "year": "2024", "datePublished": "2024-09-12", "venue": "arXiv preprint arXiv:2409.08297", "link": "https://doi.org/10.48550/arXiv.2409.08297", "tags": ["Deep Learning", "LSTM", "QLSTM", "Stock Market Prediction", "Quantum Machine Learning"] }
+    {
+      "id": 1,
+      "title": "Comparative Study of Long Short-Term Memory (LSTM) and Quantum Long Short-Term Memory (QLSTM): Prediction of Stock Market Movement",
+      "authors": "Mahmood, Tariq., Ahmad, Ibtasam., Ansar, M. M. Z., Darwish, J. A., & Sherwani, R. A. K.",
+      "authorList": [
+        "Tariq Mahmood",
+        "Ibtasam Ahmad",
+        "M. M. Z. Ansar",
+        "J. A. Darwish",
+        "R. A. K. Sherwani"
+      ],
+      "year": "2024",
+      "datePublished": "2024-09-12",
+      "venue": "arXiv preprint arXiv:2409.08297",
+      "link": "https://doi.org/10.48550/arXiv.2409.08297",
+      "tags": [
+        "Deep Learning",
+        "LSTM",
+        "QLSTM",
+        "Stock Market Prediction",
+        "Quantum Machine Learning"
+      ]
+    }
   ],
   "blog": [
-    { "id": 1, "title": "Agentic AI: Key Terms You Should Know", "category": "AI", "date": "Mar 12, 2025", "datePublished": "2025-03-12", "excerpt": "A clear breakdown of the core terms used in discussing autonomous, decision-making AI systems.", "link": "https://medium.com/@shibtasam/agentic-ai-key-terms-you-should-know-42758ff4dab0" },
-    { "id": 2, "title": "Exploring the Landscape of Multiple LLMs", "category": "AI", "date": "Feb 14, 2025", "datePublished": "2025-02-14", "excerpt": "An overview of top language model providers and the strengths of each ecosystem.", "link": "https://medium.com/@shibtasam/exploring-the-landscape-of-multiple-large-language-models-24dd2ec27ad8" },
-    { "id": 3, "title": "Advanced Prompting Techniques for LLMs", "category": "AI", "date": "Dec 2, 2024", "datePublished": "2024-12-02", "excerpt": "Delving into techniques like Least-to-Most Prompting to boost LLM output quality.", "link": "https://medium.com/@shibtasam/beyond-the-basics-advanced-prompting-techniques-for-llms-619df4919223" },
-    { "id": 4, "title": "Advanced Retrieval-Augmented Generation", "category": "AI", "date": "Sep 19, 2024", "datePublished": "2024-09-19", "excerpt": "A deep dive into state-of-the-art RAG methods and how to implement them effectively.", "link": "https://medium.com/@shibtasam/exploring-advanced-retrieval-augmented-generation-techniques-a-comprehensive-guide-to-standard-b025d37c7932" },
-    { "id": 5, "title": "Master OOP in Minutes", "category": "Programming", "date": "May 11, 2024", "datePublished": "2024-05-11", "excerpt": "A compact guide to encapsulation, abstraction, inheritance, and polymorphism.", "link": "https://medium.com/@shibtasam/master-oop-in-minutes-a-crash-course-on-encapsulation-abstraction-inheritance-polymorphism-99b3929d17b8" },
-    { "id": 6, "title": "Quantum Gates, A Brief Introduction", "category": "Quantum Computing", "date": "Aug 28, 2023", "datePublished": "2023-08-28", "excerpt": "Understand how quantum gates manipulate qubit states in basic quantum circuits.", "link": "https://medium.com/@shibtasam/quantum-gates-a-brief-introduction-1a39085bea57" }
+    {
+      "id": 7,
+      "title": "DBMS: The Complete Guide",
+      "category": "Databases",
+      "date": "Nov 11, 2026",
+      "datePublished": "2026-11-11",
+      "excerpt": "Databases from the basics to SQL, NoSQL and vector databases, with interview practice at the end.",
+      "link": "https://medium.com/@shibtasam/dbms-the-complete-guide-3102b21b7fcc"
+    },
+    {
+      "id": 8,
+      "title": "The Complete Guide to How LLMs Work and What Makes Each Model Different",
+      "category": "AI",
+      "date": "Jul 13, 2026",
+      "datePublished": "2026-07-13",
+      "excerpt": "Transformers, attention, mixture of experts and quantization, then a model-by-model comparison.",
+      "link": "https://medium.com/@shibtasam/the-complete-guide-to-how-llms-work-and-what-makes-each-model-different-1fdcbfea433d",
+      "explain": {
+        "art": "attention",
+        "point": "Attention is how a model works out which words belong together. My example is a sentence about a tired cat.",
+        "steps": [
+          "The sentence is split into tokens. The model sees each one as a list of numbers.",
+          "Take the word \"it\". Its query asks what it refers to.",
+          "That query is compared with the keys of the other words. \"cat\" matches best.",
+          "The value of \"cat\" is mixed into \"it\", so \"it\" now carries the meaning of the cat."
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "title": "Retrieval-Augmented Generation (RAG): The Complete Guide from Beginner to Advance Architect",
+      "category": "AI",
+      "date": "Jun 24, 2026",
+      "datePublished": "2026-06-24",
+      "excerpt": "RAG from first principles to systems that search 500 million documents.",
+      "link": "https://medium.com/@shibtasam/retrieval-augmented-generation-rag-the-complete-guide-from-beginner-to-advance-architect-71ac6aa82840",
+      "explain": {
+        "art": "rag",
+        "point": "If the search brings back the wrong passages, no prompt will rescue the answer. I'd fix retrieval first.",
+        "steps": [
+          "Someone asks a question.",
+          "The system searches your documents for passages with a similar meaning.",
+          "The best passages go to the model along with the question.",
+          "The model writes its answer from those passages, so you can check the source."
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "title": "The Complete Evolution: From LLMs to Agentic AI",
+      "category": "AI",
+      "date": "Jun 4, 2026",
+      "datePublished": "2026-06-04",
+      "excerpt": "How language models, RAG, agents and multi-agent systems build on each other.",
+      "link": "https://medium.com/@shibtasam/the-complete-evolution-from-llms-to-agentic-ai-3e7978b572bc",
+      "explain": {
+        "art": "layers",
+        "point": "Modern AI systems come in four layers, and each one builds on the layer below it.",
+        "steps": [
+          "A large language model predicts what comes next in a text.",
+          "RAG connects it to outside knowledge, so it can use private and recent information.",
+          "An agent can call tools and plan several steps to reach a goal.",
+          "In agentic AI, several agents split the work, the way a software team has a developer and a tester."
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "title": "System Design & Architecture Knowledge Base (Explained)",
+      "category": "System Design",
+      "date": "May 6, 2026",
+      "datePublished": "2026-05-06",
+      "excerpt": "Scalable systems in plain English, from data structures to distributed architectures.",
+      "link": "https://medium.com/@shibtasam/system-design-architecture-knowledge-base-explained-766903acfd85"
+    },
+    {
+      "id": 12,
+      "title": "150 + NLP Algorithms",
+      "category": "NLP",
+      "date": "Sep 22, 2025",
+      "datePublished": "2025-09-22",
+      "excerpt": "Short code examples, from regular expressions and TF-IDF to BERT.",
+      "link": "https://medium.com/@shibtasam/150-nlp-algorithms-aaa59f854136"
+    },
+    {
+      "id": 13,
+      "title": "Beyond Prompts Engineering: Mastering Context Engineering for Smarter AI Systems",
+      "category": "AI",
+      "date": "Aug 5, 2025",
+      "datePublished": "2025-08-05",
+      "excerpt": "What a model needs to see besides the prompt: memory, retrieved documents, tools and rules.",
+      "link": "https://medium.com/@shibtasam/beyond-prompts-engineering-mastering-context-engineering-for-smarter-ai-systems-e921b20c7750"
+    },
+    {
+      "id": 14,
+      "title": "The Rise of Specialized AI: A New Era of Intelligent Models",
+      "category": "AI",
+      "date": "May 19, 2025",
+      "datePublished": "2025-05-19",
+      "excerpt": "LLMs, large concept models and other model types, and what each is for.",
+      "link": "https://medium.com/@shibtasam/the-rise-of-specialized-ai-a-new-era-of-intelligent-models-dc19edee14b0"
+    },
+    {
+      "id": 1,
+      "title": "Agentic AI: Key Terms You Should Know",
+      "category": "AI",
+      "date": "Mar 12, 2025",
+      "datePublished": "2025-03-12",
+      "excerpt": "What people mean by the main terms in agentic AI.",
+      "link": "https://medium.com/@shibtasam/agentic-ai-key-terms-you-should-know-42758ff4dab0"
+    },
+    {
+      "id": 2,
+      "title": "Exploring the Landscape of Multiple LLMs",
+      "category": "AI",
+      "date": "Feb 14, 2025",
+      "datePublished": "2025-02-14",
+      "excerpt": "Who the main language model providers are and what each is good at.",
+      "link": "https://medium.com/@shibtasam/exploring-the-landscape-of-multiple-large-language-models-24dd2ec27ad8"
+    },
+    {
+      "id": 3,
+      "title": "Advanced Prompting Techniques for LLMs",
+      "category": "AI",
+      "date": "Dec 2, 2024",
+      "datePublished": "2024-12-02",
+      "excerpt": "Least-to-Most Prompting and other ways to get better output from an LLM.",
+      "link": "https://medium.com/@shibtasam/beyond-the-basics-advanced-prompting-techniques-for-llms-619df4919223"
+    },
+    {
+      "id": 4,
+      "title": "Advanced Retrieval-Augmented Generation",
+      "category": "AI",
+      "date": "Sep 19, 2024",
+      "datePublished": "2024-09-19",
+      "excerpt": "Newer RAG methods and how to implement them.",
+      "link": "https://medium.com/@shibtasam/exploring-advanced-retrieval-augmented-generation-techniques-a-comprehensive-guide-to-standard-b025d37c7932"
+    },
+    {
+      "id": 5,
+      "title": "Master OOP in Minutes",
+      "category": "Programming",
+      "date": "May 11, 2024",
+      "datePublished": "2024-05-11",
+      "excerpt": "Encapsulation, abstraction, inheritance and polymorphism, kept short.",
+      "link": "https://medium.com/@shibtasam/master-oop-in-minutes-a-crash-course-on-encapsulation-abstraction-inheritance-polymorphism-99b3929d17b8"
+    },
+    {
+      "id": 6,
+      "title": "Quantum Gates, A Brief Introduction",
+      "category": "Quantum Computing",
+      "date": "Aug 28, 2023",
+      "datePublished": "2023-08-28",
+      "excerpt": "How quantum gates change the state of a qubit in a basic circuit.",
+      "link": "https://medium.com/@shibtasam/quantum-gates-a-brief-introduction-1a39085bea57"
+    }
   ],
   "certifications": [
-    { "id": 1, "title": "Meta Full-Stack Engineer Certificate", "issuer": "Meta", "year": "2024" },
-    { "id": 2, "title": "IBM AI Engineering Professional Certificate", "issuer": "IBM", "year": "2024" },
-    { "id": 3, "title": "IBM Data Science Professional Certificate", "issuer": "IBM", "year": "2024" },
-    { "id": 4, "title": "Machine Learning Specialization", "issuer": "DeepLearning.AI · Stanford University", "year": "2023" },
-    { "id": 5, "title": "Microsoft Certified: Azure AI Fundamentals", "issuer": "Microsoft", "year": "2022" },
-    { "id": 6, "title": "NAVTTC - Artificial Intelligence", "issuer": "National Vocational & Technical Training Commission", "year": "2023" },
-    { "id": 7, "title": "Graphic Design", "issuer": "Alison", "year": "2021" }
+    {
+      "id": 5,
+      "title": "Microsoft Certified: Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "year": "2022",
+      "link": "https://www.credly.com/badges/5af24d9b-5794-436e-add3-4ae1cefd6ec5",
+      "group": "main"
+    },
+    {
+      "id": 2,
+      "title": "IBM AI Engineering Professional Certificate",
+      "issuer": "IBM",
+      "year": "2024",
+      "link": "https://www.credly.com/badges/7a8f02af-381b-4ee2-bd2e-7c9e1eccdbc4",
+      "group": "main"
+    },
+    {
+      "id": 12,
+      "title": "Generative AI with Large Language Models",
+      "issuer": "DeepLearning.AI and AWS",
+      "year": "2024",
+      "group": "main",
+      "link": "https://coursera.org/verify/WYWEKE7NSYXZ"
+    },
+    {
+      "id": 4,
+      "title": "Machine Learning Specialization",
+      "issuer": "DeepLearning.AI · Stanford University",
+      "year": "2023",
+      "link": "https://coursera.org/verify/specialization/K6KMCT7Y62BY",
+      "group": "main"
+    },
+    {
+      "id": 1,
+      "title": "Meta Full-Stack Engineer Certificate",
+      "issuer": "Meta",
+      "year": "2024",
+      "group": "main"
+    },
+    {
+      "id": 8,
+      "title": "Meta Back-End Developer Professional Certificate",
+      "issuer": "Meta",
+      "year": "2024",
+      "group": "main",
+      "link": "https://coursera.org/verify/professional-cert/TT4V5WD3NV8M"
+    },
+    {
+      "id": 3,
+      "title": "IBM Data Science Professional Certificate",
+      "issuer": "IBM",
+      "year": "2023",
+      "group": "main"
+    },
+    {
+      "id": 10,
+      "title": "Cybersecurity Essentials",
+      "issuer": "Cisco Networking Academy",
+      "year": "2023",
+      "group": "main"
+    },
+    {
+      "id": 14,
+      "title": "Deep Neural Networks with PyTorch",
+      "issuer": "IBM",
+      "year": "2024",
+      "group": "ai",
+      "link": "https://coursera.org/verify/GR4QAX55385E"
+    },
+    {
+      "id": 15,
+      "title": "Building Deep Learning Models with TensorFlow",
+      "issuer": "IBM",
+      "year": "2024",
+      "group": "ai",
+      "link": "https://coursera.org/verify/UTT479GDZ326"
+    },
+    {
+      "id": 16,
+      "title": "Improving Deep Neural Networks",
+      "issuer": "DeepLearning.AI",
+      "year": "2023",
+      "group": "ai",
+      "link": "https://coursera.org/verify/PAYHE4YE9X7W"
+    },
+    {
+      "id": 13,
+      "title": "Build Basic Generative Adversarial Networks (GANs)",
+      "issuer": "DeepLearning.AI",
+      "year": "2024",
+      "group": "ai",
+      "link": "https://coursera.org/verify/PF3E3SP9SZRT"
+    },
+    {
+      "id": 17,
+      "title": "Computer Vision in Microsoft Azure",
+      "issuer": "Microsoft",
+      "year": "2024",
+      "group": "ai",
+      "link": "https://coursera.org/verify/GCLAQHSR8ZRZ"
+    },
+    {
+      "id": 18,
+      "title": "Quantum Computing for Natural Sciences",
+      "issuer": "openHPI, with IBM Quantum",
+      "year": "2023",
+      "group": "ai"
+    },
+    {
+      "id": 6,
+      "title": "NAVTTC - Artificial Intelligence",
+      "issuer": "National Vocational & Technical Training Commission",
+      "year": "2023",
+      "group": "ai"
+    },
+    {
+      "id": 19,
+      "title": "DevOps on AWS: Code, Build, and Test",
+      "issuer": "Amazon Web Services",
+      "year": "2024",
+      "group": "cloud"
+    },
+    {
+      "id": 20,
+      "title": "AWS Cloud Technical Essentials",
+      "issuer": "Amazon Web Services",
+      "year": "2024",
+      "group": "cloud",
+      "link": "https://coursera.org/verify/EFWPXXUKZ9QF"
+    },
+    {
+      "id": 21,
+      "title": "Cloud Computing Foundations",
+      "issuer": "Duke University",
+      "year": "2024",
+      "group": "cloud",
+      "link": "https://coursera.org/verify/XBBXMSXNBZN5"
+    },
+    {
+      "id": 11,
+      "title": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "year": "2021",
+      "group": "security"
+    },
+    {
+      "id": 9,
+      "title": "Meta Front-End Developer Professional Certificate",
+      "issuer": "Meta",
+      "year": "2024",
+      "group": "dev",
+      "link": "https://coursera.org/verify/professional-cert/79XM6QV8CQCS"
+    },
+    {
+      "id": 22,
+      "title": "IBM Data Analyst Professional Certificate",
+      "issuer": "IBM",
+      "year": "2023",
+      "group": "dev",
+      "link": "https://coursera.org/verify/professional-cert/P5ZMWV4AX8T4"
+    },
+    {
+      "id": 23,
+      "title": "APM Project Fundamentals Qualification (PFQ)",
+      "issuer": "Association for Project Management",
+      "year": "2021",
+      "group": "other",
+      "link": "https://www.credly.com/badges/84d48b7d-377b-4007-a656-3098df8580e4"
+    },
+    {
+      "id": 7,
+      "title": "Graphic Design",
+      "issuer": "Alison",
+      "year": "2021",
+      "group": "other"
+    }
   ],
   "resume": {
     "downloadLink": "https://drive.google.com/file/d/18oKWxH1YQzTl3OHRV5iDJod-_atCo3wd/view?usp=drivesdk",
     "education": [
-      { "id": 1, "degree": "BS (Hons) Computational Physics", "school": "University of the Punjab", "period": "Oct 2019 to Jul 2023 · CGPA: 3.40", "note": "Thesis: Prediction of Stock Exchange Data Using LSTM & QLSTM" },
-      { "id": 2, "degree": "Diploma in Artificial Intelligence", "school": "NAVTTC - University of the Punjab", "period": "Jan 2022 to Oct 2022", "note": "FYP: Personal Protection Equipment Detection using YOLO" }
+      {
+        "id": 3,
+        "degree": "Master's in Artificial Intelligence",
+        "school": "University of Management and Technology (UMT)",
+        "period": "started 2026",
+        "note": "In progress"
+      },
+      {
+        "id": 1,
+        "degree": "BS (Hons) Computational Physics",
+        "school": "University of the Punjab",
+        "period": "Oct 2019 to Jul 2023 · CGPA: 3.40",
+        "note": "Thesis: Prediction of Stock Exchange Data Using LSTM & QLSTM"
+      },
+      {
+        "id": 2,
+        "degree": "Diploma in Artificial Intelligence",
+        "school": "NAVTTC - University of the Punjab",
+        "period": "Jan 2022 to Oct 2022",
+        "note": "FYP: Personal Protection Equipment Detection using YOLO"
+      }
     ]
   },
   "testimonials": [
-    { "id": 1, "name": "Louis Dubois", "role": "Client", "company": "Healthcare AI Project, France", "initials": "LD", "content": "We collaborated with Ibtasam in March 2024 for a French healthcare AI assistant. His work on NLP and document understanding using LLMs was remarkable. He was professional, responsive, and always ahead of schedule." },
-    { "id": 2, "name": "Fatima Al Nahyan", "role": "Director", "company": "Dubai-based Firm, UAE", "initials": "FA", "content": "In August 2024, Ibtasam built a voice-enabled custom callbot for our firm. His implementation of Twilio and OpenAI made the solution highly interactive. Clients love it. Highly recommended!" },
-    { "id": 3, "name": "Chloe Smith", "role": "Co-Founder", "company": "AI Startup, Australia", "initials": "CS", "content": "In January 2025, Ibtasam helped us launch an AI-powered product recommendation engine. His creativity and command over data pipelines and vector databases really set him apart from other developers we have worked with." },
-    { "id": 4, "name": "Ahmad Zulkifli", "role": "Head of IT", "company": "University, Malaysia", "initials": "AZ", "content": "We hired Ibtasam in April 2025 to build a chatbot that answers academic queries from PDFs for our university. The final product was precise, fast, and extremely user-friendly. Excellent work all around!" },
-    { "id": 5, "name": "Sarah Chen", "role": "CTO", "company": "TechForward Inc., USA", "initials": "SC", "content": "Ibtasam built a full RAG pipeline that cut our document processing time by 65%. He handled the entire stack himself, from the React frontend to the FastAPI backend and vector database. Delivered ahead of schedule with clean, well-documented code." },
-    { "id": 6, "name": "Emma Thompson", "role": "Head of Operations", "company": "LogiFlow Ltd., UK", "initials": "ET", "content": "Our team was drowning in manual reporting every week. Ibtasam built multi-agent automation that now handles everything in minutes. We save over 20 hours every week and the ROI was clear within the first month." },
-    { "id": 7, "name": "David Park", "role": "Product Manager", "company": "B2B SaaS Startup, Singapore", "initials": "DP", "content": "Ibtasam built our customer-facing AI chatbot end to end. It now handles 80% of support queries automatically and our team only steps in for complex edge cases. Professional, communicative, and the code quality is genuinely excellent." },
-    { "id": 8, "name": "James Wilson", "role": "Engineering Lead", "company": "Automation Agency, Australia", "initials": "JW", "content": "We brought Ibtasam in for a complex multi-agent AI project. He structured the entire architecture, built it cleanly, and the system has been running in production for over 4 months without a single issue. Will absolutely work together again." }
+    {
+      "id": 1,
+      "name": "Louis Dubois",
+      "role": "Client",
+      "company": "Healthcare AI Project, France",
+      "initials": "LD",
+      "content": "We collaborated with Ibtasam in March 2024 for a French healthcare AI assistant. His work on NLP and document understanding using LLMs was remarkable. He was professional, responsive, and always ahead of schedule."
+    },
+    {
+      "id": 2,
+      "name": "Fatima Al Nahyan",
+      "role": "Director",
+      "company": "Dubai-based Firm, UAE",
+      "initials": "FA",
+      "content": "In August 2024, Ibtasam built a voice-enabled custom callbot for our firm. His implementation of Twilio and OpenAI made the solution highly interactive. Clients love it. Highly recommended!"
+    },
+    {
+      "id": 3,
+      "name": "Chloe Smith",
+      "role": "Co-Founder",
+      "company": "AI Startup, Australia",
+      "initials": "CS",
+      "content": "In January 2025, Ibtasam helped us launch an AI-powered product recommendation engine. His creativity and command over data pipelines and vector databases really set him apart from other developers we have worked with."
+    },
+    {
+      "id": 4,
+      "name": "Ahmad Zulkifli",
+      "role": "Head of IT",
+      "company": "University, Malaysia",
+      "initials": "AZ",
+      "content": "We hired Ibtasam in April 2025 to build a chatbot that answers academic queries from PDFs for our university. The final product was precise, fast, and extremely user-friendly. Excellent work all around!"
+    },
+    {
+      "id": 5,
+      "name": "Sarah Chen",
+      "role": "CTO",
+      "company": "TechForward Inc., USA",
+      "initials": "SC",
+      "content": "Ibtasam built a full RAG pipeline that cut our document processing time by 65%. He handled the entire stack himself, from the React frontend to the FastAPI backend and vector database. Delivered ahead of schedule with clean, well-documented code."
+    },
+    {
+      "id": 6,
+      "name": "Emma Thompson",
+      "role": "Head of Operations",
+      "company": "LogiFlow Ltd., UK",
+      "initials": "ET",
+      "content": "Our team was drowning in manual reporting every week. Ibtasam built multi-agent automation that now handles everything in minutes. We save over 20 hours every week and the ROI was clear within the first month."
+    },
+    {
+      "id": 7,
+      "name": "David Park",
+      "role": "Product Manager",
+      "company": "B2B SaaS Startup, Singapore",
+      "initials": "DP",
+      "content": "Ibtasam built our customer-facing AI chatbot end to end. It now handles 80% of support queries automatically and our team only steps in for complex edge cases. Professional, communicative, and the code quality is genuinely excellent."
+    },
+    {
+      "id": 8,
+      "name": "James Wilson",
+      "role": "Engineering Lead",
+      "company": "Automation Agency, Australia",
+      "initials": "JW",
+      "content": "We brought Ibtasam in for a complex multi-agent AI project. He structured the entire architecture, built it cleanly, and the system has been running in production for over 4 months without a single issue. Will absolutely work together again."
+    }
   ],
   "contact": {
     "label": "Get In Touch",
-    "heading": "Let's Build Something",
-    "paragraph": "Have an AI project in mind? Tell me what you need built: the problem, the timeline, the constraints. I'll come back within 24 hours with a clear plan and honest pricing.",
+    "heading": "Tell me what you need built",
+    "paragraph": "Tell me the problem, your timeline and any constraints. I reply within 24 hours, and I'm the person who will build it.",
     "formHeading": "Send a Message",
-    "availability": { "status": "Currently accepting projects", "responseTime": "Typical response time: within 24 hours" },
-    "whatsapp": { "label": "Message on WhatsApp", "href": "https://wa.me/message/NNXCQB4E5X7HF1" },
+    "availability": {
+      "status": "Currently accepting projects",
+      "responseTime": "Typical response time: within 24 hours"
+    },
+    "whatsapp": {
+      "label": "Message on WhatsApp",
+      "href": "https://wa.me/message/NNXCQB4E5X7HF1"
+    },
     "channels": [
-      { "label": "Email", "value": "shibtasam@gmail.com", "href": "mailto:shibtasam@gmail.com", "icon": "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" },
-      { "label": "LinkedIn", "value": "linkedin.com/in/ibtasam-ahmad", "href": "https://pk.linkedin.com/in/ibtasam-ahmad", "icon": "M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z" }
+      {
+        "label": "Email",
+        "value": "shibtasam@gmail.com",
+        "href": "mailto:shibtasam@gmail.com",
+        "icon": "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/ibtasam-ahmad",
+        "href": "https://pk.linkedin.com/in/ibtasam-ahmad",
+        "icon": "M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z"
+      }
     ],
-    "projectTypes": ["Full-Stack AI Product", "LLM / Chatbot Development", "AI Automation & Pipelines", "SaaS Development", "API Development", "Data Intelligence", "Other"]
+    "projectTypes": [
+      "Full-Stack AI Product",
+      "Mobile App",
+      "LLM / Chatbot Development",
+      "AI Automation & Pipelines",
+      "SaaS Development",
+      "API Development",
+      "Data Intelligence",
+      "Other"
+    ]
   },
   "footer": {
     "copyrightName": "Ibtasam Ahmad",
     "social": [
-      { "name": "GitHub", "href": "https://github.com/Ibtasam-Ahmad" },
-      { "name": "LinkedIn", "href": "https://pk.linkedin.com/in/ibtasam-ahmad" },
-      { "name": "Medium", "href": "https://medium.com/@shibtasam" }
+      {
+        "name": "GitHub",
+        "href": "https://github.com/Ibtasam-Ahmad"
+      },
+      {
+        "name": "LinkedIn",
+        "href": "https://pk.linkedin.com/in/ibtasam-ahmad"
+      },
+      {
+        "name": "Medium",
+        "href": "https://medium.com/@shibtasam"
+      }
     ]
+  },
+  "house": {
+    "heading": "The jobs I do on your project",
+    "intro": "An agency usually splits a project between several people. I do all of these jobs myself, so whatever you ask about, you're asking the person who built it.",
+    "departments": [
+      {
+        "name": "Product and scoping",
+        "does": "I turn your problem into a plan, a timeline and a number that tells us whether it worked."
+      },
+      {
+        "name": "Interface",
+        "does": "I build the screens your customers use, in React and Next.js, or React Native for phones."
+      },
+      {
+        "name": "AI and data science",
+        "does": "I choose and train the models, then connect them to your data through retrieval and agents."
+      },
+      {
+        "name": "Backend",
+        "does": "APIs, accounts, payments, databases and background jobs."
+      },
+      {
+        "name": "Cloud and DevOps",
+        "does": "I deploy to AWS, GCP, Azure or Vercel and automate the releases."
+      },
+      {
+        "name": "Quality and testing",
+        "does": "I score AI features on a held-out test set before your users see them."
+      },
+      {
+        "name": "Support and handover",
+        "does": "I monitor the live system. You get the code and the documentation."
+      }
+    ]
+  },
+  "physics": {
+    "heading": "Physics I've simulated",
+    "intro": "I wrote these simulations in C# in 2023. Here the same models run live in your browser, so every run is different. Each title links to the original code.",
+    "figures": [
+      {
+        "title": "Lorenz attractor",
+        "text": "Three simple equations that never settle and never repeat.",
+        "image": "/graphics/lorenz.svg",
+        "alt": "A line looping around two wings, never crossing the same path twice, with its last position marked in amber.",
+        "href": "https://github.com/Ibtasam-Ahmad/Lorentz-Attractor",
+        "sim": "lorenz"
+      },
+      {
+        "title": "Cluster growth",
+        "text": "Particles wander at random and stick to whatever they touch first. The amber ones have just landed.",
+        "image": "/graphics/dla.svg",
+        "alt": "A branching, coral-like cluster grown outward from one amber seed.",
+        "href": "https://github.com/Ibtasam-Ahmad/DLA-Cluster-Growth_Model",
+        "sim": "cluster"
+      },
+      {
+        "title": "Ising model",
+        "text": "A 51 by 51 grid of magnetic spins. They flip as the grid warms up and settle as it cools.",
+        "image": "/graphics/ising.svg",
+        "alt": "A square grid of dots, mostly pale, with patches of flipped spins in amber.",
+        "href": "https://github.com/Ibtasam-Ahmad/Ising_Monte_Carlo",
+        "sim": "ising"
+      }
+    ],
+    "code": [
+      {
+        "title": "Zero to AI Engineer",
+        "text": "A free learning path with more than 400 notebooks. It starts with the basics of machine learning and ends with agentic AI.",
+        "href": "https://github.com/Ibtasam-Ahmad/zero-to-ai-engineer"
+      },
+      {
+        "title": "Anonymous Chat",
+        "text": "A chat and file-transfer server in one Python file. Whoever opens the link is in, with no account or install.",
+        "href": "https://github.com/Ibtasam-Ahmad/Anonymous-Chat"
+      }
+    ]
+  },
+  "mobileDemos": {
+    "heading": "Try two demos",
+    "intro": "Here are two demos I made for this site: a game about orbits and a counting app for children. They run right in the page.",
+    "game": {
+      "title": "Escape Earth.",
+      "text": "Pick a launch speed and see what gravity does with it. The speeds are the real ones for a launch from 400 km up."
+    },
+    "kids": {
+      "title": "Count and grow.",
+      "text": "Count the oranges and tap the number. Each right answer grows the plant, and adding starts halfway through."
+    }
   }
 }

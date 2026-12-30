@@ -43,6 +43,7 @@ function credentials() {
     name: c.title,
     credentialCategory: 'certificate',
     dateCreated: c.year,
+    ...('link' in c && c.link ? { url: c.link } : {}),
     recognizedBy: { '@type': 'Organization', name: c.issuer },
   }));
 }
@@ -58,6 +59,7 @@ function offerCatalog() {
       itemOffered: {
         '@type': 'Service',
         name: s.title,
+        url: absolute(`services/${s.slug}`),
         description: s.description,
         provider: { '@id': absolute('#person') },
         areaServed: 'Worldwide',
@@ -74,7 +76,7 @@ const person = {
   jobTitle: site.jobTitle,
   description: site.description,
   email: `mailto:${site.email}`,
-  image: absolute('opengraph-image'),
+  image: absolute('ibtasam-ahmad.jpg'),
   knowsAbout: knowsAbout(),
   knowsLanguage: ['en', 'ur'],
   sameAs: site.sameAs,
@@ -85,11 +87,12 @@ const person = {
     addressCountry: site.location.country,
   },
   worksFor: { '@type': 'Organization', name: site.worksFor.name },
-  alumniOf: site.alumniOf.map((a) => ({
+  // Past employers belong here: `affiliation` would claim they are current.
+  alumniOf: [...site.alumniOf.map((a) => ({
     '@type': 'CollegeOrUniversity',
     name: a.name,
     url: a.url,
-  })),
+  })), ...pastEmployers()],
   hasOccupation: {
     '@type': 'Occupation',
     name: site.jobTitle,
@@ -98,8 +101,48 @@ const person = {
   },
   hasCredential: credentials(),
   makesOffer: offerCatalog().itemListElement,
-  ...(pastEmployers().length ? { affiliation: pastEmployers() } : {}),
 };
+
+/** The business itself, separate from the person who runs it. */
+const business = {
+  '@type': 'ProfessionalService',
+  '@id': absolute('#business'),
+  name: `${site.name}, AI software house`,
+  url: absolute(),
+  image: absolute('opengraph-image'),
+  description: site.description,
+  email: `mailto:${site.email}`,
+  founder: { '@id': absolute('#person') },
+  areaServed: 'Worldwide',
+  address: person.address,
+  hasOfferCatalog: offerCatalog(),
+};
+
+/** Markup for one service page. */
+export function serviceJsonLd(s: (typeof services)[number]) {
+  const url = absolute(`services/${s.slug}`);
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        '@id': `${url}#service`,
+        name: s.metaTitle,
+        description: s.metaDescription,
+        url,
+        areaServed: 'Worldwide',
+        provider: { '@type': 'ProfessionalService', '@id': absolute('#business'), name: business.name, url: absolute() },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: site.name, item: absolute() },
+          { '@type': 'ListItem', position: 2, name: s.title, item: url },
+        ],
+      },
+    ],
+  };
+}
 
 const website = {
   '@type': 'WebSite',
@@ -163,7 +206,8 @@ const blogPostings = {
   })),
 };
 
-const educationalCredentials = resume.education.map((e) => ({
+/* A degree still in progress is shown on the page but is not a credential yet. */
+const educationalCredentials = resume.education.filter((e) => e.note !== 'In progress').map((e) => ({
   '@type': 'EducationalOccupationalCredential',
   name: e.degree,
   description: e.note,
@@ -178,6 +222,7 @@ export function jsonLdGraph() {
     '@context': 'https://schema.org',
     '@graph': [
       { ...person, hasCredential: [...credentials(), ...educationalCredentials] },
+      business,
       website,
       profilePage,
       blogPostings,

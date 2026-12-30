@@ -1,41 +1,42 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
-import Services from '@/components/Services';
-import About from '@/components/About';
-import Approach from '@/components/Approach';
 import Projects from '@/components/Projects';
+import Departments from '@/components/Departments';
+import Services from '@/components/Services';
+import Approach from '@/components/Approach';
+import Certified from '@/components/Certified';
+import About from '@/components/About';
+import Physics from '@/components/Physics';
 import Experience from '@/components/Experience';
+import Testimonials from '@/components/Testimonials';
+import Resume from '@/components/Resume';
 import Publications from '@/components/Publications';
 import Blog from '@/components/Blog';
-import Certifications from '@/components/Certifications';
-import Resume from '@/components/Resume';
-import Testimonials from '@/components/Testimonials';
 import Contact from '@/components/Contact';
-import WhatsAppFloat from '@/components/WhatsAppFloat';
-import BackToTop from '@/components/BackToTop';
-import PixelCat from '@/components/PixelCat';
 
+/* Order follows a buyer's questions: what have you done, what can you do for
+   me, how do you work, who are you, who vouches for you, how do we start. */
 export default function Home() {
   return (
     <>
+      <a className="skip-link" href="#main">Skip to content</a>
       <Header />
-      <main>
+      <main id="main">
         <Hero />
-        <Services />
-        <About />
-        <Approach />
+        <Certified />
         <Projects />
-        <Experience />
-        <Publications />
+        <Departments />
+        <Services />
+        <Approach />
+        <About />
+        <Physics />
         <Blog />
-        <Certifications />
-        <Resume />
+        <Experience />
         <Testimonials />
+        <Resume />
+        <Publications />
         <Contact />
       </main>
-      <WhatsAppFloat />
-      <BackToTop />
-      <PixelCat />
     </>
   );
 }
